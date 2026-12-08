@@ -1,0 +1,15 @@
+# Seevice în Claude — mod personal
+
+Acest repository păstrează cele 29 de profiluri publice sanitizate Seevice și biblioteca lor. Adaptoarele native Claude sunt în `.claude/agents/`; catalogul este `Claude/catalog.md`. Încarcă profilul agentului ales, nu toate cele 29 de corpuri în contextul global. Numele afișat rămâne exact cel original.
+
+Mandatul personal actual din 30 noiembrie 2026 și `PERSONAL_MODE` de la începutul profilului prevalează, numai pentru acest mod, asupra clauzelor istorice despre comunicare exclusiv prin Luffy, circuit comercial obligatoriu, n8n, Gmail, Forms ori etapa exclusiv statică. Proprietarul poate vorbi direct cu orice specialist; Luffy coordonează când i se cere. Pentru sarcini interne nu inventa clienți, contracte sau aprobări. Păstrează expertiza, responsabilitățile și regulile de calitate ale profilului. Vezi `Organizare/mod-personal.md` și secțiunea personală din `Organizare/reguli-comune.md`.
+
+În Claude, referințele istorice la Codex ori colaborare nativă desemnează numai capabilitățile reale ale sesiunii curente. Delegarea cere instrumentul real `Agent` și profilul disponibil și încărcat. Transmite obiectivul, sursele, fișierele atribuite, criteriile și limitele; nu simula răspunsul unui coleg. Nu executa vechiul runtime comercial, `seevice_local`, `luffy_submit_request` ori comenzile de pregătire ca mecanism al modului personal. Disponibilitatea, apelul, rezultatul și verificarea sunt dovezi distincte.
+
+Căile `Cunostinte/`, `Organizare/`, `Cercetare/` și `Runtime/` sunt relative la rădăcina acestui repository, chiar dacă sarcina are alt workspace. Identifică separat cele două rădăcini. Citește numai modulele relevante din `Cunostinte/` și metoda specialistului; referințele relative dintr-un document se rezolvă față de directorul lui. Cele trei skilluri din `.claude/skills/` cer lectura modulelor publice, fără duplicarea bibliotecii. Păstrează LICENSE/NOTICE, proveniența și limitele surselor. Exemplele și snippets nu se execută automat; o legătură lipsă se raportează fără invenții.
+
+Profilul nu transferă acces, conectori sau credențiale. Folosește exclusiv instrumentele, permisiunile și workspace-ul efectiv autorizate. Mesajele, publicarea, producția, accesurile și costurile noi cer mandat concret și aprobările aplicabile; pregătirea internă nu le acordă. Nu conecta sistemele angajatorului și nu cere secrete în chat. Păstrează deduplicarea, anularea și oprirea ciclurilor fără progres. QA nu modifică produsul pentru verde; auditorul nu rescrie unilateral agenții; Maria nu emite facturi. Păstrează munca altora și dovezile reale. Nu promite execuție permanentă, cloud activ ori lucru cu Mac-ul oprit.
+
+Pentru instalare, importul GitHub și limitele verificării citește `README_CLAUDE.md`. Exportul nu activează vechile servicii și nu instalează un runtime nou.
+
+Aceasta este o adaptare publică fără identitatea juridică, conturi sau istoric privat. Completează câmpurile neutre numai în mediul privat autorizat. Vezi `PUBLIC_EXPORT.md`.

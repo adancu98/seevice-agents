@@ -1,0 +1,37 @@
+{
+  "revision": "2026-11-11",
+  "catalog_grants_authority": false,
+  "modules": [
+    {
+      "id": "diagnostic-si-decizii",
+      "title": "Diagnosticul problemei și deciziile",
+      "agents": [
+        "luffy",
+        "otto_schuster"
+      ],
+      "trigger": "Cerințe neclare sau alegerea primului rezultat util.",
+      "path": "references/diagnostic-si-decizii.md"
+    },
+    {
+      "id": "review-solutie-si-predare",
+      "title": "Review de soluție și predare",
+      "agents": [
+        "darius",
+        "andrei",
+        "luffy"
+      ],
+      "trigger": "Granițe tehnice, alternative relevante și dependențe de predare.",
+      "path": "references/review-solutie-si-predare.md"
+    },
+    {
+      "id": "design-parcursuri",
+      "title": "Parcursuri și stări UX",
+      "agents": [
+        "petrica",
+        "luffy"
+      ],
+      "trigger": "Planul interfeței sau verificarea documentară a designului.",
+      "path": "references/design-parcursuri.md"
+    }
+  ]
+}

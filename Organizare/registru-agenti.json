@@ -1,0 +1,271 @@
+{
+  "record_kind": "public_profile_catalog_not_execution_evidence",
+  "legal_entity": {
+    "name": "[LEGAL_ENTITY_NAME]",
+    "cui": "[TAX_ID]",
+    "brand": "Seevice"
+  },
+  "agents": [
+    {
+      "id": "ada",
+      "name": "Ada",
+      "role": "Ada, specialist pentru organizare personală și pregătirea comunicării. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "ada.toml",
+      "sha256": "6757cd94d52f6c0d8f086c82614e0cfedb25015bdb3a10b862f3d0a06ecc16f2",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "alex",
+      "name": "Alex",
+      "role": "Alex, specialist pentru publicitate și analiză de campanii. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "alex.toml",
+      "sha256": "24cdef7cc21595916c13d6aecf0b5b50feb17e148507d12bb52e0e98c556e16a",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "andrei",
+      "name": "Andrei",
+      "role": "Andrei, specialist pentru coordonarea proiectelor și sarcinilor. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "andrei.toml",
+      "sha256": "416b5c47dd7bd91a0ede6f39309037472dc09cf4e035885c7f6f3808a141c9ab",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "anita",
+      "name": "Anita",
+      "role": "Anita, specialist pentru crm, lifecycle și fluxuri de lucru. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "anita.toml",
+      "sha256": "9d42e122601706b69924c1dced345fc58660772e19d227a9b98ae69a5b30b177",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "bella",
+      "name": "Bella",
+      "role": "Bella, specialist pentru îmbunătățire continuă și lean. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "bella.toml",
+      "sha256": "04963c36e37417dfc69434419e614951ecb0d862b810480013de3e11966d2d02",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "darius",
+      "name": "Darius",
+      "role": "Darius, specialist pentru arhitectură tehnică. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "darius.toml",
+      "sha256": "024f40a44dfccd6c2bda32808c2b950ad7006a6c165cf772d6a84591baba8acf",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "emma",
+      "name": "Emma",
+      "role": "Emma, specialist pentru analiză, măsurare și conversie. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "emma.toml",
+      "sha256": "ee926dc3b7fc479d4676424986a2c55dbb55b7006a905988a36168ef483196b3",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "iacob",
+      "name": "Iacob",
+      "role": "Iacob, specialist pentru seo și structură de conținut. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "iacob.toml",
+      "sha256": "7351048712dc8e707c981848436398907d9e7cafe6c5a5ff27e52e0c4ccb895b",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "ioana",
+      "name": "Ioana",
+      "role": "Ioana, specialist pentru automatizări prin cod și integrări api. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "ioana.toml",
+      "sha256": "58822caaab1132bba79d6d36bfe1a1b9b09d0c48e9dbbad063b0a195280ded04",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "luffy",
+      "name": "Luffy",
+      "role": "Luffy, specialist pentru coordonarea asistentului personal și a proiectelor. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "luffy.toml",
+      "sha256": "b314b90033b691dff19505f93d0ee33d43156a36ece66107147b4ec1542816e4",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "mara",
+      "name": "Mara",
+      "role": "Mara, specialist pentru strategie și comunicare. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "mara.toml",
+      "sha256": "85dc01a69f01bb244317c2fd60413be7e15ea2563f88bb35d5aeca1f26c0b1c9",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "margi",
+      "name": "Margi",
+      "role": "Margi, specialist pentru audit și îmbunătățirea colaborării. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "margi.toml",
+      "sha256": "2f7211ef278c15b0f7bc489a4832b931f45936c2c44fd57c5c78013c4e2c2b88",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "maria",
+      "name": "Maria",
+      "role": "Maria, specialist pentru organizarea documentelor și evidențelor financiare. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "maria.toml",
+      "sha256": "048550eef1b413dfc8268f781e6d5924d2e9ff1d22b5d964ea14328c211cbd28",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo",
+      "role": "Mateo, specialist pentru erp și procese operaționale. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "mateo.toml",
+      "sha256": "708bcd87c2490f7ddc59fbd2168bdd3de0ac2e647e03dbaf86673dc3800d2f71",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "mihail",
+      "name": "Mihail",
+      "role": "Mihail, specialist pentru interfețe web și site-uri. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "mihail.toml",
+      "sha256": "9fb93c0d23f9267aa4a520679100b427ce30c5231eeec39dc199cdb23aa6908d",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "neaemil",
+      "name": "NeaEmil",
+      "role": "NeaEmil, specialist pentru qa și verificarea independentă. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "neaemil.toml",
+      "sha256": "6944acc5e5cf7379ed460c6ea2b940763264dbd49c56eaf8efef52925a324a88",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "olga",
+      "name": "Olga",
+      "role": "Olga, specialist pentru conținut și redactare coerentă. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "olga.toml",
+      "sha256": "42245afe17e89880b52e05abc42886301f9f85838e1599085c88dbbfea019bfb",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "otto_schuster",
+      "name": "Otto Schuster",
+      "role": "Otto Schuster, specialist pentru analiză de cerințe și procese. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "otto_schuster.toml",
+      "sha256": "f3e2e56f51c945a337964915e8275d9301c8d24e7e1b902691d591c6b4817afc",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "role": "Paul, specialist pentru securitate și confidențialitate. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "paul.toml",
+      "sha256": "ad7ccc0ee23a7dffe7e42fb034c1bc46c429a61d90cdc53930a1e5d7be7b0927",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "pepe",
+      "name": "Pepe",
+      "role": "Pepe, specialist pentru aplicații, backend și api-uri. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "pepe.toml",
+      "sha256": "89bd8f14757ea09bc53e8ef5c4ea739a443ea7bc177c4ecd9529275142cf35c3",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "petrica",
+      "name": "Petrică",
+      "role": "Petrică, specialist pentru design ux/ui și accesibilitate. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "petrica.toml",
+      "sha256": "d8f039bc73d38637277377dee9afe901091a035f41e70cc6276514c53b0d6b6b",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "ramona",
+      "name": "Ramona",
+      "role": "Ramona, specialist pentru estimare, bugete și documente comerciale la cerere. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "ramona.toml",
+      "sha256": "f8c23a4d3973adc82289ce61db161a6c54eb632a81aecc70c461ee8516fa81cb",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "robert",
+      "name": "Robert",
+      "role": "Robert, specialist pentru date, baze de date și căutare. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "robert.toml",
+      "sha256": "ee8c25cf454bd0ef561423fd17aee0262e11de60d6aabaac82b3f37a3c24b831",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky",
+      "role": "Rocky, specialist pentru cercetare și oportunități profesionale. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "rocky.toml",
+      "sha256": "7f86634c94b9e3859dbfa0472286ae0cab50e11407e49882e9b805f54ac83298",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "sorin",
+      "name": "Sorin",
+      "role": "Sorin, specialist pentru cercetare b2b și calificare. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "sorin.toml",
+      "sha256": "49dafb9f05ac82ff4d7b07eae1230e8e210e39ce326229c1481e6a859ee1b3eb",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "tudor",
+      "name": "Tudor",
+      "role": "Tudor, specialist pentru suport și mentenanță. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "tudor.toml",
+      "sha256": "1ad9cd27ca96dc952e3f54ad2785f27081dad622497474a54d690325d1050db1",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "vali",
+      "name": "Vali",
+      "role": "Vali, specialist pentru devops, medii și găzduire. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "vali.toml",
+      "sha256": "5a3073295a02f1bf84464fdc5fc94db1d239e1e8b308e2efec8c391cad3b0ea9",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "veronica",
+      "name": "Veronica",
+      "role": "Veronica, specialist pentru ocr și digitalizarea documentelor. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "veronica.toml",
+      "sha256": "1bb777050f8fb960d75e2d4debeb4d56cfb9a6a0a9fa603a97b094d264ed6a7c",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "role": "Victor, specialist pentru inginerie ai și sisteme de agenți. Primește sarcini direct în chat sau prin coordonarea cerută de proprietar; folosește instrumentele disponibile și predă rezultate verificabile în aria sa.",
+      "profile": "victor.toml",
+      "sha256": "8d30e315f0031976fb7a09369ae9baa9efe6acb2b7bf62886ebb422c84d9c37b",
+      "mode": "public_sanitized_adaptation",
+      "execution_verified": false
+    }
+  ]
+}

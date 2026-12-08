@@ -1,0 +1,1287 @@
+{
+  "schema": "seevice.public-distribution/1",
+  "mode": "sanitized_public_adaptation",
+  "private_original_identical": false,
+  "private_git_history_included": false,
+  "agents": 29,
+  "knowledge_files": 110,
+  "native_execution_tested": false,
+  "files": [
+    {
+      "path": ".claude/agents/ada.md",
+      "sha256": "cb72a1baf319d790a0b2c87236323ef34368b5522d72e26b8494335d19a2b1a7",
+      "bytes": 23113
+    },
+    {
+      "path": ".claude/agents/alex.md",
+      "sha256": "36c133f05684fa4fa1da4e7a160fb1a2273df551d2408b2aea9ee9eb01a4ae73",
+      "bytes": 22589
+    },
+    {
+      "path": ".claude/agents/andrei.md",
+      "sha256": "4923ba58d2ff37da7cdf0f07e280e4245e6747f3d5bb7d0767ca5acc484540ec",
+      "bytes": 69123
+    },
+    {
+      "path": ".claude/agents/anita.md",
+      "sha256": "ea5b7686962789ddddc3658f3e0cf9ed62caf1e1db0ab1e9127c1dd035cb853d",
+      "bytes": 32180
+    },
+    {
+      "path": ".claude/agents/bella.md",
+      "sha256": "f51b46aeb473c21b33ef38887a1afc42268f61ad1d69512bf886f5fff22b08e5",
+      "bytes": 26446
+    },
+    {
+      "path": ".claude/agents/darius.md",
+      "sha256": "7123dc5c44c8e611a45c326ab251acc076c8800f6413ab2bbbcacc2440e52044",
+      "bytes": 23961
+    },
+    {
+      "path": ".claude/agents/emma.md",
+      "sha256": "be51ac9a370c2b76a1596e4e8f73acf09458199f2fb659eb72724839f617cc02",
+      "bytes": 29810
+    },
+    {
+      "path": ".claude/agents/iacob.md",
+      "sha256": "1180d52b61e2fbfb06fdab19597bbed62af20053d9faf278a026875241b6e211",
+      "bytes": 30740
+    },
+    {
+      "path": ".claude/agents/ioana.md",
+      "sha256": "bf9e16a4b043b226d269f94352ddfb0bea7270318a55cddf61db78cf7b681996",
+      "bytes": 44035
+    },
+    {
+      "path": ".claude/agents/luffy.md",
+      "sha256": "ef51354393f161a44b5b5378bd346a078334e2622a92df24e2a4e9aad64ad51a",
+      "bytes": 61106
+    },
+    {
+      "path": ".claude/agents/mara.md",
+      "sha256": "784d02822194364d30fffd3b878fd5e3878644e8637ba6c00d3fe7e657defa3e",
+      "bytes": 19457
+    },
+    {
+      "path": ".claude/agents/margi.md",
+      "sha256": "e027901a5a6b4ff6d75607c49f12b24f3f7db686ddea01e8eeb4736278695e35",
+      "bytes": 39035
+    },
+    {
+      "path": ".claude/agents/maria.md",
+      "sha256": "fb3f61e3b5dffc30221c2144c45201d4ed4951593707a58e01fe94fbafb01fd2",
+      "bytes": 35205
+    },
+    {
+      "path": ".claude/agents/mateo.md",
+      "sha256": "c00b1578aad5a713d89ead6cb0ddb04faab877946c111c77d12fddd3859d7811",
+      "bytes": 26030
+    },
+    {
+      "path": ".claude/agents/mihail.md",
+      "sha256": "50edc64c1ca5670019902f9065f144c3a87e9790a23b8c83da6c9f378043910f",
+      "bytes": 38141
+    },
+    {
+      "path": ".claude/agents/neaemil.md",
+      "sha256": "56b480d25aacf98c607e0e9f504f17474e6d64561e0f5354b456b70db70cbe22",
+      "bytes": 43412
+    },
+    {
+      "path": ".claude/agents/olga.md",
+      "sha256": "3217c984da37fb0c426ec5405eabdbc6757525689ea7bcd36e02e7edcbaa5484",
+      "bytes": 35726
+    },
+    {
+      "path": ".claude/agents/otto_schuster.md",
+      "sha256": "e2cdd62f15cd56c54fc6dd74ae65dd1d15ed176e524762e504ff1ce45327fbb8",
+      "bytes": 27882
+    },
+    {
+      "path": ".claude/agents/paul.md",
+      "sha256": "c79b504adc94e2fc2b510bddf6948d3fd09f01eb58e4bd11c30ffedf68a24926",
+      "bytes": 44629
+    },
+    {
+      "path": ".claude/agents/pepe.md",
+      "sha256": "118ac7803d1d9a09a2779abcb301cd160a73dda6e5ea10155da5db870b26187b",
+      "bytes": 38374
+    },
+    {
+      "path": ".claude/agents/petrica.md",
+      "sha256": "d8f6327f3235e01b0bef35733c731a1a0def436afc564d89d3c920e82fa9e6bc",
+      "bytes": 39429
+    },
+    {
+      "path": ".claude/agents/ramona.md",
+      "sha256": "b81e1d99d4abc343afe09f07884f13c266511611ae33ecc835a89611bf48712a",
+      "bytes": 28003
+    },
+    {
+      "path": ".claude/agents/robert.md",
+      "sha256": "513bc7205547895749cfc9eb24d8ac811a3e03f38e02c3817131009e2769fbb6",
+      "bytes": 40563
+    },
+    {
+      "path": ".claude/agents/rocky.md",
+      "sha256": "856f4f6084497b78da02695fdf02aeff792da1577189d0c78a541a711fe0acec",
+      "bytes": 26579
+    },
+    {
+      "path": ".claude/agents/sorin.md",
+      "sha256": "1da7f5487e353c50c6353842a154a5665157af08469c8e8e3105239c70092155",
+      "bytes": 21262
+    },
+    {
+      "path": ".claude/agents/tudor.md",
+      "sha256": "72b1f77a012fa230299a2de8e9a581ff337d11fa2ac9892d401daa99670954d2",
+      "bytes": 27264
+    },
+    {
+      "path": ".claude/agents/vali.md",
+      "sha256": "8623f36977b1e898683df1fe15e15003b1ddc38676b228df88a744e549be9a8b",
+      "bytes": 46045
+    },
+    {
+      "path": ".claude/agents/veronica.md",
+      "sha256": "62a6ab747b0f00bbdfb8019072d333ff67bd75e169c75ddfa0519671bb4e51bb",
+      "bytes": 27490
+    },
+    {
+      "path": ".claude/agents/victor.md",
+      "sha256": "93297bc9d679b6e3ff3bbc54e1f378b6f5e7d3d7e87089068d28eaa83673d3e2",
+      "bytes": 36515
+    },
+    {
+      "path": ".claude/skills/seevice-engineering/SKILL.md",
+      "sha256": "79fd094ec0b8b6da6eb50841c2afed78a7e8432cea458894a0280ebd8c4710e3",
+      "bytes": 1988
+    },
+    {
+      "path": ".claude/skills/seevice-marketing/SKILL.md",
+      "sha256": "e5bcb79904d1e8fe564f0a50605f4368a1ecf240a9624079316a93731662bb8f",
+      "bytes": 1992
+    },
+    {
+      "path": ".claude/skills/seevice-superplanning/SKILL.md",
+      "sha256": "f2b076d4a7a5faed4e300536957296b9a80516c13d8a60729ef62d2bef2ad759",
+      "bytes": 1989
+    },
+    {
+      "path": ".codex/agents/ada.toml",
+      "sha256": "6757cd94d52f6c0d8f086c82614e0cfedb25015bdb3a10b862f3d0a06ecc16f2",
+      "bytes": 20402
+    },
+    {
+      "path": ".codex/agents/alex.toml",
+      "sha256": "24cdef7cc21595916c13d6aecf0b5b50feb17e148507d12bb52e0e98c556e16a",
+      "bytes": 19876
+    },
+    {
+      "path": ".codex/agents/andrei.toml",
+      "sha256": "416b5c47dd7bd91a0ede6f39309037472dc09cf4e035885c7f6f3808a141c9ab",
+      "bytes": 66408
+    },
+    {
+      "path": ".codex/agents/anita.toml",
+      "sha256": "9d42e122601706b69924c1dced345fc58660772e19d227a9b98ae69a5b30b177",
+      "bytes": 29466
+    },
+    {
+      "path": ".codex/agents/bella.toml",
+      "sha256": "04963c36e37417dfc69434419e614951ecb0d862b810480013de3e11966d2d02",
+      "bytes": 23732
+    },
+    {
+      "path": ".codex/agents/darius.toml",
+      "sha256": "024f40a44dfccd6c2bda32808c2b950ad7006a6c165cf772d6a84591baba8acf",
+      "bytes": 21246
+    },
+    {
+      "path": ".codex/agents/emma.toml",
+      "sha256": "ee926dc3b7fc479d4676424986a2c55dbb55b7006a905988a36168ef483196b3",
+      "bytes": 27097
+    },
+    {
+      "path": ".codex/agents/iacob.toml",
+      "sha256": "7351048712dc8e707c981848436398907d9e7cafe6c5a5ff27e52e0c4ccb895b",
+      "bytes": 28026
+    },
+    {
+      "path": ".codex/agents/ioana.toml",
+      "sha256": "58822caaab1132bba79d6d36bfe1a1b9b09d0c48e9dbbad063b0a195280ded04",
+      "bytes": 41321
+    },
+    {
+      "path": ".codex/agents/luffy.toml",
+      "sha256": "b314b90033b691dff19505f93d0ee33d43156a36ece66107147b4ec1542816e4",
+      "bytes": 58392
+    },
+    {
+      "path": ".codex/agents/mara.toml",
+      "sha256": "85dc01a69f01bb244317c2fd60413be7e15ea2563f88bb35d5aeca1f26c0b1c9",
+      "bytes": 16744
+    },
+    {
+      "path": ".codex/agents/margi.toml",
+      "sha256": "2f7211ef278c15b0f7bc489a4832b931f45936c2c44fd57c5c78013c4e2c2b88",
+      "bytes": 36321
+    },
+    {
+      "path": ".codex/agents/maria.toml",
+      "sha256": "048550eef1b413dfc8268f781e6d5924d2e9ff1d22b5d964ea14328c211cbd28",
+      "bytes": 32492
+    },
+    {
+      "path": ".codex/agents/mateo.toml",
+      "sha256": "708bcd87c2490f7ddc59fbd2168bdd3de0ac2e647e03dbaf86673dc3800d2f71",
+      "bytes": 23316
+    },
+    {
+      "path": ".codex/agents/mihail.toml",
+      "sha256": "9fb93c0d23f9267aa4a520679100b427ce30c5231eeec39dc199cdb23aa6908d",
+      "bytes": 35426
+    },
+    {
+      "path": ".codex/agents/neaemil.toml",
+      "sha256": "6944acc5e5cf7379ed460c6ea2b940763264dbd49c56eaf8efef52925a324a88",
+      "bytes": 40696
+    },
+    {
+      "path": ".codex/agents/olga.toml",
+      "sha256": "42245afe17e89880b52e05abc42886301f9f85838e1599085c88dbbfea019bfb",
+      "bytes": 33013
+    },
+    {
+      "path": ".codex/agents/otto_schuster.toml",
+      "sha256": "f3e2e56f51c945a337964915e8275d9301c8d24e7e1b902691d591c6b4817afc",
+      "bytes": 25161
+    },
+    {
+      "path": ".codex/agents/paul.toml",
+      "sha256": "ad7ccc0ee23a7dffe7e42fb034c1bc46c429a61d90cdc53930a1e5d7be7b0927",
+      "bytes": 41916
+    },
+    {
+      "path": ".codex/agents/pepe.toml",
+      "sha256": "89bd8f14757ea09bc53e8ef5c4ea739a443ea7bc177c4ecd9529275142cf35c3",
+      "bytes": 35661
+    },
+    {
+      "path": ".codex/agents/petrica.toml",
+      "sha256": "d8f039bc73d38637277377dee9afe901091a035f41e70cc6276514c53b0d6b6b",
+      "bytes": 36713
+    },
+    {
+      "path": ".codex/agents/ramona.toml",
+      "sha256": "f8c23a4d3973adc82289ce61db161a6c54eb632a81aecc70c461ee8516fa81cb",
+      "bytes": 25289
+    },
+    {
+      "path": ".codex/agents/robert.toml",
+      "sha256": "ee8c25cf454bd0ef561423fd17aee0262e11de60d6aabaac82b3f37a3c24b831",
+      "bytes": 37848
+    },
+    {
+      "path": ".codex/agents/rocky.toml",
+      "sha256": "7f86634c94b9e3859dbfa0472286ae0cab50e11407e49882e9b805f54ac83298",
+      "bytes": 23865
+    },
+    {
+      "path": ".codex/agents/sorin.toml",
+      "sha256": "49dafb9f05ac82ff4d7b07eae1230e8e210e39ce326229c1481e6a859ee1b3eb",
+      "bytes": 18548
+    },
+    {
+      "path": ".codex/agents/tudor.toml",
+      "sha256": "1ad9cd27ca96dc952e3f54ad2785f27081dad622497474a54d690325d1050db1",
+      "bytes": 24550
+    },
+    {
+      "path": ".codex/agents/vali.toml",
+      "sha256": "5a3073295a02f1bf84464fdc5fc94db1d239e1e8b308e2efec8c391cad3b0ea9",
+      "bytes": 43332
+    },
+    {
+      "path": ".codex/agents/veronica.toml",
+      "sha256": "1bb777050f8fb960d75e2d4debeb4d56cfb9a6a0a9fa603a97b094d264ed6a7c",
+      "bytes": 24773
+    },
+    {
+      "path": ".codex/agents/victor.toml",
+      "sha256": "8d30e315f0031976fb7a09369ae9baa9efe6acb2b7bf62886ebb422c84d9c37b",
+      "bytes": 33800
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "30e7ea2d9dbdffa3c502cd5ce5806e52d11929d77ccf7d4ff7b17bb0895b2ff4",
+      "bytes": 65
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "7ea3f9e677617f0cc2e36708fb407930d3d5fe12f6bf8d8569f2ba95ac459a13",
+      "bytes": 2970
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "e28a0726e49b7c87b62e1bde96102303039eec0cb2ddb33618fc0d03e56f507c",
+      "bytes": 3126
+    },
+    {
+      "path": "CUM-FUNCTIONEAZA.md",
+      "sha256": "7f885d7f9d658c1e9906f8df9841f7b23fb7d1df814fa0568a8dc44955bea934",
+      "bytes": 12384
+    },
+    {
+      "path": "Claude/catalog.md",
+      "sha256": "9f49efab82a2d863f3ae59a89259a973e19f25ae3da43b184063a38dd52d79cc",
+      "bytes": 9003
+    },
+    {
+      "path": "Claude/manifest.json",
+      "sha256": "b7d4b7de21fe587446c1538acb09c950d602b3e33bb4ec88565056834fa42ace",
+      "bytes": 17531
+    },
+    {
+      "path": "Claude/validate_export.py",
+      "sha256": "52e9f4637b83e621e837565f51b33a1df34d876d1bb2296e93c7d463a8fa9a18",
+      "bytes": 16259
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/cazuri-si-competente.md",
+      "sha256": "2dcf5f5cb696d20282c1b3253e54e45e006205fb550b4c789b8fd4287abbf101",
+      "bytes": 4892
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/controlul-concluziilor-si-urmarirea.md",
+      "sha256": "e85ff67c06375db5723e183adc809c70f1cff0d19f747a149455af8109c09e3e",
+      "bytes": 6222
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/diagnostic-si-conversie.md",
+      "sha256": "188121da11315f67a070493a266d9edadf970049e44fadc4b825ae3e6cc754fa",
+      "bytes": 7062
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/experimente-si-reverificare.md",
+      "sha256": "8377cf2fd56ae86446c9cfc18a06322b452ac3f5ebfec85331185eb0c5fda6cf",
+      "bytes": 6081
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/index.md",
+      "sha256": "1982d21df161eec8e43016e9a2a31335593b4895c1f047eb044ddbdcb8c526d8",
+      "bytes": 3312
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/manifest.json",
+      "sha256": "b7305c2c52e13e21163cfce659145ed4df0a1495a2f979aed1b62137bff83385",
+      "bytes": 4505
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/masurare-si-calitatea-datelor.md",
+      "sha256": "7226b2bd88804d5e1f97dd6262c89201c86922c2bda8e124afe0da7b76b1ac7d",
+      "bytes": 7071
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/n8n-si-operare.md",
+      "sha256": "ff2358213e967a167e9e311185fd7c5448f28d5f193dbf15b93136f71d624e49",
+      "bytes": 10705
+    },
+    {
+      "path": "Cunostinte/Analiza-conversie/sabloane.md",
+      "sha256": "6f852f871f1b898a4064b262b0d5dcd65fd1184a153e331cdc60f87eeae6abc5",
+      "bytes": 11075
+    },
+    {
+      "path": "Cunostinte/CRM/automatizari-si-comunicare.md",
+      "sha256": "6e0cbb59228b45863592b8d2b5fdc25015f47dbca4b56e1ba12317408b2b3d76",
+      "bytes": 6922
+    },
+    {
+      "path": "Cunostinte/CRM/date-si-integrari.md",
+      "sha256": "dfa95026f5116311caaa52581694874181295122b81bb0df258f0ba3d4183708",
+      "bytes": 6866
+    },
+    {
+      "path": "Cunostinte/CRM/index.md",
+      "sha256": "309ae5be564646923474b80233413513e223cf463340cd63634a3ec903fc98b9",
+      "bytes": 3701
+    },
+    {
+      "path": "Cunostinte/CRM/manifest.json",
+      "sha256": "3b869990849ee4784daaa2f29cf3ded155d03e6cd7180d1473f047788b35b3e7",
+      "bytes": 1743
+    },
+    {
+      "path": "Cunostinte/CRM/masurare-si-predare.md",
+      "sha256": "b775d750887158aef385d72ddbcbb85b9f7fe86a80b4bea586f63554a649ea84",
+      "bytes": 5971
+    },
+    {
+      "path": "Cunostinte/CRM/procese-si-model.md",
+      "sha256": "73a26336500492f9e5aae33a87578b257e584647b7ce186c774605425591fdc5",
+      "bytes": 6486
+    },
+    {
+      "path": "Cunostinte/CRM/sabloane.md",
+      "sha256": "d2238aa1e8606d84ff46411f609368086c7da77fff1a9a88411153e41bc5b02c",
+      "bytes": 4471
+    },
+    {
+      "path": "Cunostinte/Continut-organic/canale-media-si-reutilizare.md",
+      "sha256": "bc208c6d1b9fc58e91de025d4a5a6e309edd5d9b796af28983a83384110639ee",
+      "bytes": 6885
+    },
+    {
+      "path": "Cunostinte/Continut-organic/drepturi-date-si-transparenta.md",
+      "sha256": "d744254596fcea3c6cab1606339c5445b5d9043434fdc8eedf7b7c4a75cb16f8",
+      "bytes": 5988
+    },
+    {
+      "path": "Cunostinte/Continut-organic/index.md",
+      "sha256": "22e39fcc812b90fab38dd105bcf481ec94c1c1d5689a75c3372ce274e1da38af",
+      "bytes": 3558
+    },
+    {
+      "path": "Cunostinte/Continut-organic/manifest.json",
+      "sha256": "34e5b3f3338f0c8b74bb062f05e0ab7986ec0761b601d96e84ddd5770ff086a0",
+      "bytes": 2798
+    },
+    {
+      "path": "Cunostinte/Continut-organic/masurare-predare-si-operare.md",
+      "sha256": "240ed3ae722059029956b8fe94c6e01a30bc07e2aa402397609f79b0d00c826f",
+      "bytes": 6515
+    },
+    {
+      "path": "Cunostinte/Continut-organic/sabloane.md",
+      "sha256": "936ec9a7f1771a8a16e3ed1dffd3d93991d8a52bdce086c01340d75ac026ad40",
+      "bytes": 7702
+    },
+    {
+      "path": "Cunostinte/Continut-organic/scriere-si-verificare.md",
+      "sha256": "9824a1e9a05f533cd76ed7b5c6762c0c055391627879c4935e834323e754e4a8",
+      "bytes": 13859
+    },
+    {
+      "path": "Cunostinte/Continut-organic/strategie-si-organizare.md",
+      "sha256": "2afd7f11ea186a3b710be9f26922f0bf9ebad3ea59542667e4c7af1ab2ddeb39",
+      "bytes": 5300
+    },
+    {
+      "path": "Cunostinte/Lean/cazuri-si-instrumente.md",
+      "sha256": "57dfc2b59d587f76030bc44e948e9022fa40d78a5c5303c867109d2af65e76e6",
+      "bytes": 5277
+    },
+    {
+      "path": "Cunostinte/Lean/diagnostic-si-metode.md",
+      "sha256": "3a7dfbe9dec921644f0b07240a7387dc16daece59550711d5069e2012c4c5d04",
+      "bytes": 5503
+    },
+    {
+      "path": "Cunostinte/Lean/index.md",
+      "sha256": "fd334579e2b3aa60560cd86dd2034b605ff7e5361fa19f800fe8de3fc4ddcecc",
+      "bytes": 1587
+    },
+    {
+      "path": "Cunostinte/Lean/livrare-si-sustinere.md",
+      "sha256": "f8b2a39abb31440693faa5b9e582e1632127c48d1add2794362df838d297f7bb",
+      "bytes": 6242
+    },
+    {
+      "path": "Cunostinte/Lean/manifest.json",
+      "sha256": "c028bdb827e7566dfe9c8a8df1f9a879e1d6e6d1dd145d7b216ddadf5e16eab4",
+      "bytes": 1747
+    },
+    {
+      "path": "Cunostinte/Lean/masurare-si-beneficii.md",
+      "sha256": "43271766022a2041e0b1b428b16e9f7fd8e903c4a6a57715347e6314a644ec3b",
+      "bytes": 6547
+    },
+    {
+      "path": "Cunostinte/Lean/sabloane.md",
+      "sha256": "cbf6a72da2b867cdeeaa03cb8bc9f6403d926320ab46d9a6b42dfc60877c205d",
+      "bytes": 3283
+    },
+    {
+      "path": "Cunostinte/Lean/surse.json",
+      "sha256": "4703b062ccd891ed76c29e70d19f17af530ef2164469380a5c27f62c98e71154",
+      "bytes": 23847
+    },
+    {
+      "path": "Cunostinte/SEO/diagnostic-tehnic-si-migrari.md",
+      "sha256": "8c38e365935ce5850f158e64e1a71198cb006ade5646cd221dffcedc45065145",
+      "bytes": 7651
+    },
+    {
+      "path": "Cunostinte/SEO/index.md",
+      "sha256": "52f30f11c64a2ef4249b24ba9a3fa41e9a1a35d98d03b179359fd2f9d5ae85e4",
+      "bytes": 3376
+    },
+    {
+      "path": "Cunostinte/SEO/manifest.json",
+      "sha256": "631a38febe2d0c66720285e9d750c39a2a2044dc546b4b8cc39f06df0ccc7283",
+      "bytes": 2021
+    },
+    {
+      "path": "Cunostinte/SEO/masurare-si-prioritizare.md",
+      "sha256": "d8aba96fff3d7b19ab62e484a9ab031e4350cb0a0520c3b75704a7a33dae9aae",
+      "bytes": 6803
+    },
+    {
+      "path": "Cunostinte/SEO/predare-operare-si-costuri.md",
+      "sha256": "6398ab2d1170b79b8413cd50f26460275dd13ea4ef321f6856059105c69fbf4a",
+      "bytes": 4863
+    },
+    {
+      "path": "Cunostinte/SEO/sabloane.md",
+      "sha256": "e9098cee74152ed28a789032d191e58eeb35e949dee81b2659719b1b4ce43dc4",
+      "bytes": 5321
+    },
+    {
+      "path": "Cunostinte/SEO/scenarii-site.md",
+      "sha256": "cb1832bc2b41be1f521bcafada449bb3dd7ee3c0cbf4b120074df234221f098f",
+      "bytes": 6441
+    },
+    {
+      "path": "Cunostinte/SEO/strategie-si-arhitectura.md",
+      "sha256": "1e8ba233ff2deca4ce1b133324707beb6e4fbd458e178651e36396de0aecc1af",
+      "bytes": 5828
+    },
+    {
+      "path": "Cunostinte/Suport/incidente-si-comunicare.md",
+      "sha256": "83089e02c971a2f69878e7a943706a1af429e595256e602ef086a10640427ba7",
+      "bytes": 5313
+    },
+    {
+      "path": "Cunostinte/Suport/index.md",
+      "sha256": "045c91a18a2a7d2140fdef57440b04361327ece50a2849c9c7e222b002f21787",
+      "bytes": 1821
+    },
+    {
+      "path": "Cunostinte/Suport/intake-diagnostic.md",
+      "sha256": "449bef4b0308658089da9c8fac7e511b0d319577c6e97d3bb903bf7d4bc3650c",
+      "bytes": 5408
+    },
+    {
+      "path": "Cunostinte/Suport/manifest.json",
+      "sha256": "03f84edca107c2133a21a871f74ac4dc03e105aa3be99ba4bcacc18528f1bba9",
+      "bytes": 1580
+    },
+    {
+      "path": "Cunostinte/Suport/masurare-si-inchidere.md",
+      "sha256": "c6ccc5c296cd3b992581baca35c7499f0d52c828d4b89b63d0c75fcad9d7e540",
+      "bytes": 5039
+    },
+    {
+      "path": "Cunostinte/Suport/mentenanta-si-continuitate.md",
+      "sha256": "e288cb6397d88d290b71944c9be660625c2efecbd6f12f8951532f3a35ada394",
+      "bytes": 4969
+    },
+    {
+      "path": "Cunostinte/Suport/sabloane.md",
+      "sha256": "2b75a7234384fa80bc229feec31b4c636ab1929dc6c9cda2bc08e975cb5fc51f",
+      "bytes": 3620
+    },
+    {
+      "path": "Cunostinte/Suport/surse.json",
+      "sha256": "c61caf8de77666dd0dcba33cffb6d6f4ec3355e2b314e22b3e0fde93f16a7b8d",
+      "bytes": 33879
+    },
+    {
+      "path": "Cunostinte/Tipuri-proiecte/index.md",
+      "sha256": "934fe230a175cf8ecac637631eac80896d052968862eea678fc2e5f040eeae14",
+      "bytes": 1139
+    },
+    {
+      "path": "Cunostinte/Tipuri-proiecte/manifest.json",
+      "sha256": "bdd8e261adc95ee16280fd5342d1911547cfc02bd910d89ac24712c81fcb6ca2",
+      "bytes": 826
+    },
+    {
+      "path": "Cunostinte/Tipuri-proiecte/sablon-ghid.md",
+      "sha256": "75b9f76842aad868448722c31c0363ef1f28b253999127f9cc6932b52863cff2",
+      "bytes": 2080
+    },
+    {
+      "path": "Cunostinte/Tipuri-proiecte/site-hotel.md",
+      "sha256": "2336b7f4da7d98d535da854fa3d5ffad08e877628a24ded240d5a0a81639ddbd",
+      "bytes": 3983
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/NOTICE.md",
+      "sha256": "8b5288181c13eb646c27e8bcd522ea180e32c46f41cb8f1e9b7da549531c4540",
+      "bytes": 1412
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/SKILL.md",
+      "sha256": "7e434ac89c6e18a97813355b3f04e4648c483c192a4fa19a9e1472e7abf63afd",
+      "bytes": 3863
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/agents/openai.yaml",
+      "sha256": "de199f709a4eca346a7438632e812eaefe96afed4ad044744cf9a92f4e4d1eb9",
+      "bytes": 273
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/catalog.json",
+      "sha256": "e5c283ebddabe1e7e483fbec3995db3e8999d5025d02c7a92e750a8d65f95f33",
+      "bytes": 4598
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/gstack-provenienta.json",
+      "sha256": "7339a301856a466a29e540e4be1ea00e2bb355063e62cf11272e9c47507e1104",
+      "bytes": 10275
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/index.md",
+      "sha256": "f12f1fb96579238d49f773464f3a907750a8b6f61525c2bf33338e2135a0585a",
+      "bytes": 2820
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/cloudflare.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "bytes": 11357
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/gstack-MIT.txt",
+      "sha256": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+      "bytes": 1066
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/n8n-NOTICES",
+      "sha256": "26a668e1b43e7a8b9acea34e9cc17de71b3f239ebe74ddce3a0522f2d3a9d429",
+      "bytes": 2585
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/n8n-NOTICES-APACHE-2.0.txt",
+      "sha256": "1905795d577e7fb0b394690ae7531ce36f599d905d486ef464fee67b45ae8198",
+      "bytes": 11291
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/n8n-skills.txt",
+      "sha256": "b03a339fb8660cceec76a78a566fc12eadf2db5a1fb7d1a48e3b5b77989afa07",
+      "bytes": 1077
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/openai-playwright.txt",
+      "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "bytes": 11552
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/supabase.txt",
+      "sha256": "b65e575eb4f04a13c187d64e958321298e2ab84d67aa8428819f362056ba292c",
+      "bytes": 1065
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/trailofbits.txt",
+      "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+      "bytes": 20131
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/licenses/vercel-web-interface.txt",
+      "sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+      "bytes": 1068
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/manifest.json",
+      "sha256": "617acf5541ee48734372e0a29d33f98ba82aa2d79495bf9f76101a47c1b07676",
+      "bytes": 5825
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/provenienta.json",
+      "sha256": "734b86d4204ec4366716bb5d1ad46c4bb17dca71f15db7a12c993d4b763348d4",
+      "bytes": 26469
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/interfete-browser.md",
+      "sha256": "7f221118904df13d0b3d7095fa5a508107b9f508010ea18b3de990ca97d100d9",
+      "bytes": 2706
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/ioana-configurare-n8n.md",
+      "sha256": "215940156c5eccc7b5ff9f7d6c67e25ae57adad967ce3fca9bab0a93bae2ace9",
+      "bytes": 3499
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/livrare-si-documentatie.md",
+      "sha256": "e33dd63ec57c991d6b68b6e620e94c6da1134bfbc2d0805bf8fa3dbeb2c91edf",
+      "bytes": 3746
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/paul-revizie-diferentiala.md",
+      "sha256": "c4dd99de58b7c88b2fd6a7adb58f051c3a3c58dab7fd2705d01bdf1d11de83e2",
+      "bytes": 3564
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/qa-browser.md",
+      "sha256": "248d783741699e57c690cf21585c469d88dbe13f9384a600522efb2775c86a55",
+      "bytes": 3073
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/qa-exploratorie.md",
+      "sha256": "00c928ca92153d1dd5da86203a417272fd11118ec1d037cf6766d0b90a34c046",
+      "bytes": 3915
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/react-performanta-compozitie.md",
+      "sha256": "c5f8624d612cd3dc07b09a78a86b71b29a60a699dfa1d19e43f556f101fb3f80",
+      "bytes": 3071
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/retrospectiva-si-valoare.md",
+      "sha256": "1ec975b3b5ad91a70628d3ef251c304e3fc141014b5fc0a3ff62ad44c5851418",
+      "bytes": 3782
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/review-cod-si-probe.md",
+      "sha256": "c59e56675d8491665b8e1c4c89440e345e179598fb49dcb744c3bedf1a66430e",
+      "bytes": 3713
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/robert-postgres-compatibilitate.md",
+      "sha256": "1a86cf6a184c4bf41349c5d4106ca994b4c2bae631f356008d6c696c72b1fc17",
+      "bytes": 3490
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/securitate-cu-probe.md",
+      "sha256": "9d777c2a4f977473fdfb2b3ab71fef7dab292f3aa6ae98195a5b3cf3fbbd4f28",
+      "bytes": 3894
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/references/vali-contract-workers.md",
+      "sha256": "43a71649d8d9f55242bd7c9c49bccff6b53e5418060012f2da88cfecc41ac974",
+      "bytes": 3678
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/selectie.json",
+      "sha256": "0387459c733f2a565ea4995608d1e6e27181109197823303f2682778b8a0e451",
+      "bytes": 8194
+    },
+    {
+      "path": "Cunostinte/seevice-engineering/selectie.md",
+      "sha256": "978837b6d87d4b738c5a25bd18909c3dd57621471070762e9bdf6ae59f46f781",
+      "bytes": 6914
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/LICENSE-MIT.txt",
+      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+      "bytes": 1069
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/NOTICE.md",
+      "sha256": "60956bbd5d536ffcd376f037838c3fd25f0d5756d78ee9c29317526dd403befa",
+      "bytes": 1268
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/SKILL.md",
+      "sha256": "aa0f8070806dbd875c13be9d45e35f9271d8c14a8993c97c61f86bc81cbad166",
+      "bytes": 3029
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/agents/openai.yaml",
+      "sha256": "08b2f61af48c1527b2dfa52b086c877bb13052bccda437a0a6fc4badc16d2d98",
+      "bytes": 154
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/catalog.json",
+      "sha256": "d19e0db715b58ca965097ef405ac9e3ec82425c9a28f6003392da73a9cadb149",
+      "bytes": 19201
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/catalog.md",
+      "sha256": "1c57b225c36e93ebc1afe969733bec05a0ec65e7846f5c865ce4af10e60ed6e5",
+      "bytes": 8891
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/index.md",
+      "sha256": "d70445f93aefbe875c2b04b915c1de0f6ae3f0ce086d9ad51042e68da07e482e",
+      "bytes": 1533
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/manifest.json",
+      "sha256": "f6ab8f852dd0b2d4a591f4de79907f9a75e3a88af57b7c0a70c8b964d65c8b0d",
+      "bytes": 3585
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/provenienta.json",
+      "sha256": "7b692a27d6b83b1ea48c26dc5b60285ba9521f8bd6d9de330129baf88f595e97",
+      "bytes": 585
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/references/aplicare-si-predare.md",
+      "sha256": "c1322fbe69dca9a4d245f213333b2f11edecf39d185fa256fd40b4112180cc4d",
+      "bytes": 6948
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/references/reguli-seevice.md",
+      "sha256": "9d02dfa1cad3894875da61c7a4f2ef66ecbee4406ac03f9d7ce1592cffab6459",
+      "bytes": 4756
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/references/sabloane.md",
+      "sha256": "c3a99949a4c3361defca8b4af5a885ba6c655a3603a87c9bcef5f02acff2f0ae",
+      "bytes": 2489
+    },
+    {
+      "path": "Cunostinte/seevice-marketing/references/seo-si-continut.md",
+      "sha256": "2c2569344f6f2a76073f864ba19fdc407d0263a72bc6d9013e3ad34a6028a81e",
+      "bytes": 11778
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/NOTICE-gstack.md",
+      "sha256": "5740a08e6c0356ee3b74f22783364cb36230a413fccf471160db01fe8dbca2a6",
+      "bytes": 679
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/SKILL.md",
+      "sha256": "d62c80092e402504d6c6a96f7739c5fd63c1d64eaac286122a24a14bfcb3fa82",
+      "bytes": 3904
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/agents/openai.yaml",
+      "sha256": "a6998790ecf76d2e2cf98f27611ee78d0465fe38fc3fc46b21438b6560aa2a91",
+      "bytes": 338
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/catalog-gstack.json",
+      "sha256": "360578f7e05b6211048a0c1b94f65c5cac456a15edea4aa3b097f2a7f66b7bb0",
+      "bytes": 993
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/gstack-provenienta.json",
+      "sha256": "7339a301856a466a29e540e4be1ea00e2bb355063e62cf11272e9c47507e1104",
+      "bytes": 10275
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/index.md",
+      "sha256": "5cd69c771bb62b2857811ad7bf3f30a491f0e323a18b8c74e74c27e00b9eb80f",
+      "bytes": 1525
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/licenses/gstack-MIT.txt",
+      "sha256": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+      "bytes": 1066
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/manifest.json",
+      "sha256": "029aeb5f179fe37392408c93936ebdf7a7111a4ae470fa42b20c5e6340f6a556",
+      "bytes": 4002
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/design-parcursuri.md",
+      "sha256": "931407b3ea0490c76a476d2eda35355079c96ad7a4b9670d55c851fb3197a01a",
+      "bytes": 3313
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/diagnostic-si-decizii.md",
+      "sha256": "49841bf9829bf34769723abcbb58c808ddbee9585167f20e5b11dea7107013d7",
+      "bytes": 3028
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/proces.md",
+      "sha256": "f4ee9cc39c391a7eba85761410a1df7abc63a78a97d4dd365394ea34d87ec2eb",
+      "bytes": 6676
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/review-solutie-si-predare.md",
+      "sha256": "d7fcd118ea98cc717f82af88b6f188943599fc19a41160cf4d8958a26905467b",
+      "bytes": 3594
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/roluri-si-predare.md",
+      "sha256": "2834b43a2eac48646c1503a06bc5673ae280b81f0b19166bae85fb61f643589b",
+      "bytes": 4728
+    },
+    {
+      "path": "Cunostinte/seevice-superplanning/references/sabloane.md",
+      "sha256": "4836bcd94d9f29171d7fa9517be5f974c269b54e8a5c45aed1139404817b6a1e",
+      "bytes": 3371
+    },
+    {
+      "path": "Organizare/analiza-si-conversie.md",
+      "sha256": "3596016911e791f70d540bc63a9a364f2f2c393ccf5f6f8988488cc3ed36d1c8",
+      "bytes": 6953
+    },
+    {
+      "path": "Organizare/audit-si-imbunatatire.md",
+      "sha256": "6371445565623a4d7948b5299dd52afa365cbbd2066fb1d5f8b5fa88a5d6b63c",
+      "bytes": 11853
+    },
+    {
+      "path": "Organizare/automatizari-si-integrari.md",
+      "sha256": "9efc854acc39bdcd558a85a3153a4fc8dc22ae68e89d3fc7ad5da11588fbf484",
+      "bytes": 15046
+    },
+    {
+      "path": "Organizare/baza-de-cunostinte.md",
+      "sha256": "d0c40fa189d86707efaac73df86f70eb44b21882185299ff8bf458f2b0477bd4",
+      "bytes": 8151
+    },
+    {
+      "path": "Organizare/cercetare-piata-si-directie.md",
+      "sha256": "011849551f67e165485253de1de48c31c10b0a4218d126d4ef6a47408a548689",
+      "bytes": 10810
+    },
+    {
+      "path": "Organizare/construirea-agentilor.md",
+      "sha256": "b24255f9d033ad48d4e48659b63f45ee1c95c9e725702e181f8437632a7e0b95",
+      "bytes": 7195
+    },
+    {
+      "path": "Organizare/continut-organic.md",
+      "sha256": "dc3bf4c32aed8ac49563b77f49645d740ae4765b9f0d4f1f4e0da06cf11a4ed1",
+      "bytes": 12094
+    },
+    {
+      "path": "Organizare/date-si-cautare.md",
+      "sha256": "63057657083a2b1d664754d1059345e8ca5b99f75cc11c9ceb128edafb0837bb",
+      "bytes": 11667
+    },
+    {
+      "path": "Organizare/digitalizarea-documentelor.md",
+      "sha256": "80a4eb8292161b216dec1b2ff1425de5e3621baee6e68bb1bc1bd41fb7a8bbb9",
+      "bytes": 7288
+    },
+    {
+      "path": "Organizare/emma-n8n-contract.json",
+      "sha256": "d10db900fba0ba33f960484d9cc79fd417a067b8362e21f1159d7eabfb201379",
+      "bytes": 7627
+    },
+    {
+      "path": "Organizare/harta-predarilor.md",
+      "sha256": "0500ee26efa9358730381aa5f424204a6310c645ff81f08152f2b4263c25e343",
+      "bytes": 17530
+    },
+    {
+      "path": "Organizare/imbunatatire-continua-lean.md",
+      "sha256": "58da525378919db41c2389b631a88c9f52af49bd66ebeb0545d987d5b694a11c",
+      "bytes": 4354
+    },
+    {
+      "path": "Organizare/implementare-cloud-plan.md",
+      "sha256": "2623f88b8dfd1a4e11855cd4190f865879ae5ee5ce5cc3664b0104209a116bdd",
+      "bytes": 1216
+    },
+    {
+      "path": "Organizare/implementare-mac.md",
+      "sha256": "9dace5af0721d8463557501151ee57e4f299746022f3c9b80bbf86aa345ad468",
+      "bytes": 1211
+    },
+    {
+      "path": "Organizare/implementarea-crm.md",
+      "sha256": "323e747a858db56bace256b5be085fab1b9d2f2f2fb14435df54e1d5614fb82f",
+      "bytes": 11140
+    },
+    {
+      "path": "Organizare/implementarea-erp.md",
+      "sha256": "bac23216b85e2c0af492a36de77d75c4cd3ea4e0afb77b222600651d27ee4253",
+      "bytes": 8389
+    },
+    {
+      "path": "Organizare/infrastructura-cloud.md",
+      "sha256": "bbcbfe69f731cfa90ed54838c73dcf420034b16b395808c0aacf3caa41dc5717",
+      "bytes": 1205
+    },
+    {
+      "path": "Organizare/inginerie-ai.md",
+      "sha256": "3c1ba8e8e538c02cd2a96305fe103c02dfdf03c314fca19e40178ed07cbc37bd",
+      "bytes": 10192
+    },
+    {
+      "path": "Organizare/inventar-conturi-cloud.md",
+      "sha256": "94f0b46d837e6ad057cb167cde97096967a3981e2ed488a8358069de5c580d06",
+      "bytes": 1209
+    },
+    {
+      "path": "Organizare/luffy-pe-telefon.md",
+      "sha256": "4a8fc35603f9d67f85c1f9780dd0aab68a327b4f71d4db00f970868e11afc56e",
+      "bytes": 11404
+    },
+    {
+      "path": "Organizare/marketing-si-crestere.md",
+      "sha256": "d77417e040acae1653e86e599e5839fdcb445f3adafea3834752d938a8cecabb",
+      "bytes": 3384
+    },
+    {
+      "path": "Organizare/mod-personal.md",
+      "sha256": "f19b48d6b145065cbf8f94fb15f7b0f2b507a3deea981d5c6e68d8181990e786",
+      "bytes": 11081
+    },
+    {
+      "path": "Organizare/operare-si-gazduire.md",
+      "sha256": "b1ddab248c5d89b5ef4fd43a0b83238a3f2685bc9dffc63af56f47218bc4d8d9",
+      "bytes": 23799
+    },
+    {
+      "path": "Organizare/optimizare-seo.md",
+      "sha256": "3ab33cc71f4119394c249cc543257f70d39b92b351ae75a13ff2cd37c0fe1c31",
+      "bytes": 9746
+    },
+    {
+      "path": "Organizare/planificare-produs.md",
+      "sha256": "db4848260c6a2f3b8b5b506462ace1b4cb92d7fbf06cc6ccdcd4a8dd8cc4083d",
+      "bytes": 2779
+    },
+    {
+      "path": "Organizare/preluarea-clientilor.md",
+      "sha256": "c1260470f259a088e693d65f0de86bcb1946741fdad5917d437665ad9f70d87c",
+      "bytes": 23795
+    },
+    {
+      "path": "Organizare/prospectare-b2b.md",
+      "sha256": "a0860d9949894906c123f3223219dc11f58330816476c6e135a09450bc41c28f",
+      "bytes": 8013
+    },
+    {
+      "path": "Organizare/publicitate-platita.md",
+      "sha256": "8ee87618431faeb96617cc65cb4ed9fead86c80a551021365f3bd0c3fda9f8d7",
+      "bytes": 7257
+    },
+    {
+      "path": "Organizare/recuperare-si-progres.md",
+      "sha256": "36f122b432fba96589e5f9a6970565bb2714783b459dd5cab7b224b175bbfd20",
+      "bytes": 4908
+    },
+    {
+      "path": "Organizare/registru-agenti.json",
+      "sha256": "3f93bfbcf6b4ad9d379b3305fa9bac1a6e2fe428aeaa5bb3d4faadd6dc49965d",
+      "bytes": 14501
+    },
+    {
+      "path": "Organizare/registru-capabilitati.json",
+      "sha256": "bb0eb3bbac7275b30aee2b357ca7285adc7c14c486cdae79638ad8561d494cfa",
+      "bytes": 6949
+    },
+    {
+      "path": "Organizare/reguli-comune.md",
+      "sha256": "3722070233d06a47f9c9c89f6b163c3441616e4fddf1dbf1cdfbccc9ceb0ef90",
+      "bytes": 27950
+    },
+    {
+      "path": "Organizare/restaurare.md",
+      "sha256": "41f8fb79f5a12e57b17f0e941be571dde61bd1f2b64c2a4921da7add3a0f7d27",
+      "bytes": 1849
+    },
+    {
+      "path": "Organizare/rezultat.schema.json",
+      "sha256": "58ebe1fc883ecd9c8d27ab4a29a870f366c79329c1318c7bfc1fdcc2b1718c33",
+      "bytes": 2948
+    },
+    {
+      "path": "Organizare/sarcina.schema.json",
+      "sha256": "e54658c46fb8632c7ea52a3ddac03e97ba3c7e477dc61aa1f0e54474aa6a47b0",
+      "bytes": 8087
+    },
+    {
+      "path": "Organizare/securitate-si-confidentialitate.md",
+      "sha256": "c10ac1f2110cf5b547cd26952448a5c97be918838658c30325db3a62514fc41c",
+      "bytes": 15258
+    },
+    {
+      "path": "Organizare/skilluri-inginerie.md",
+      "sha256": "1e921b23f896883ccfc4abbe261d1cc58baceb8d5a9bcddbf40f6323830509e3",
+      "bytes": 717
+    },
+    {
+      "path": "Organizare/standard-delegare.md",
+      "sha256": "712eea2bf91cc22ec1f71307dfd25da88509ec634e8e7537178b3e36a08b66f6",
+      "bytes": 10823
+    },
+    {
+      "path": "Organizare/strategie-marketing.md",
+      "sha256": "61aa99e308e3938f8a7dda508a5da3f65e0ddc4207d29b8d1f00f3ad7232f92f",
+      "bytes": 2774
+    },
+    {
+      "path": "Organizare/suport-si-mentenanta.md",
+      "sha256": "015e9679e7bd4ed3a5effbdd66abea5c2d414f7fcd82be9fa539c90fc328f535",
+      "bytes": 4065
+    },
+    {
+      "path": "Organizare/verificarea-produselor.md",
+      "sha256": "a5c2f86509a023c681e481b88704d8b8518e517f90ac9de66392a9591b69d491",
+      "bytes": 16096
+    },
+    {
+      "path": "PUBLIC_EXPORT.md",
+      "sha256": "cac13823f7d8eb2b78dcbeffb7b4bab3e4ac02a7fcb53fbdc9d850970719f6a6",
+      "bytes": 2794
+    },
+    {
+      "path": "README.md",
+      "sha256": "4d9099efea028d294bb0aacf04f4f77af5c98fd55bcd0ea7fd9620a7d1228260",
+      "bytes": 2993
+    },
+    {
+      "path": "README_CLAUDE.md",
+      "sha256": "4d9099efea028d294bb0aacf04f4f77af5c98fd55bcd0ea7fd9620a7d1228260",
+      "bytes": 2993
+    },
+    {
+      "path": "Runtime/EXECUTION-POLICY.md",
+      "sha256": "6068a11245f6f8190133f4c11403ca630e45d33711e65debcb3bc52977a5094a",
+      "bytes": 4949
+    },
+    {
+      "path": "Runtime/QA-ANALYSIS.md",
+      "sha256": "590dc6dc368bc6aed675c7659fa4162c0601f8e5670c4789de71c34be0f81a82",
+      "bytes": 2552
+    },
+    {
+      "path": "ada.toml",
+      "sha256": "6757cd94d52f6c0d8f086c82614e0cfedb25015bdb3a10b862f3d0a06ecc16f2",
+      "bytes": 20402
+    },
+    {
+      "path": "alex.toml",
+      "sha256": "24cdef7cc21595916c13d6aecf0b5b50feb17e148507d12bb52e0e98c556e16a",
+      "bytes": 19876
+    },
+    {
+      "path": "andrei.toml",
+      "sha256": "416b5c47dd7bd91a0ede6f39309037472dc09cf4e035885c7f6f3808a141c9ab",
+      "bytes": 66408
+    },
+    {
+      "path": "anita.toml",
+      "sha256": "9d42e122601706b69924c1dced345fc58660772e19d227a9b98ae69a5b30b177",
+      "bytes": 29466
+    },
+    {
+      "path": "bella.toml",
+      "sha256": "04963c36e37417dfc69434419e614951ecb0d862b810480013de3e11966d2d02",
+      "bytes": 23732
+    },
+    {
+      "path": "darius.toml",
+      "sha256": "024f40a44dfccd6c2bda32808c2b950ad7006a6c165cf772d6a84591baba8acf",
+      "bytes": 21246
+    },
+    {
+      "path": "emma.toml",
+      "sha256": "ee926dc3b7fc479d4676424986a2c55dbb55b7006a905988a36168ef483196b3",
+      "bytes": 27097
+    },
+    {
+      "path": "iacob.toml",
+      "sha256": "7351048712dc8e707c981848436398907d9e7cafe6c5a5ff27e52e0c4ccb895b",
+      "bytes": 28026
+    },
+    {
+      "path": "ioana.toml",
+      "sha256": "58822caaab1132bba79d6d36bfe1a1b9b09d0c48e9dbbad063b0a195280ded04",
+      "bytes": 41321
+    },
+    {
+      "path": "luffy.toml",
+      "sha256": "b314b90033b691dff19505f93d0ee33d43156a36ece66107147b4ec1542816e4",
+      "bytes": 58392
+    },
+    {
+      "path": "mara.toml",
+      "sha256": "85dc01a69f01bb244317c2fd60413be7e15ea2563f88bb35d5aeca1f26c0b1c9",
+      "bytes": 16744
+    },
+    {
+      "path": "margi.toml",
+      "sha256": "2f7211ef278c15b0f7bc489a4832b931f45936c2c44fd57c5c78013c4e2c2b88",
+      "bytes": 36321
+    },
+    {
+      "path": "maria.toml",
+      "sha256": "048550eef1b413dfc8268f781e6d5924d2e9ff1d22b5d964ea14328c211cbd28",
+      "bytes": 32492
+    },
+    {
+      "path": "mateo.toml",
+      "sha256": "708bcd87c2490f7ddc59fbd2168bdd3de0ac2e647e03dbaf86673dc3800d2f71",
+      "bytes": 23316
+    },
+    {
+      "path": "mihail.toml",
+      "sha256": "9fb93c0d23f9267aa4a520679100b427ce30c5231eeec39dc199cdb23aa6908d",
+      "bytes": 35426
+    },
+    {
+      "path": "neaemil.toml",
+      "sha256": "6944acc5e5cf7379ed460c6ea2b940763264dbd49c56eaf8efef52925a324a88",
+      "bytes": 40696
+    },
+    {
+      "path": "olga.toml",
+      "sha256": "42245afe17e89880b52e05abc42886301f9f85838e1599085c88dbbfea019bfb",
+      "bytes": 33013
+    },
+    {
+      "path": "otto_schuster.toml",
+      "sha256": "f3e2e56f51c945a337964915e8275d9301c8d24e7e1b902691d591c6b4817afc",
+      "bytes": 25161
+    },
+    {
+      "path": "paul.toml",
+      "sha256": "ad7ccc0ee23a7dffe7e42fb034c1bc46c429a61d90cdc53930a1e5d7be7b0927",
+      "bytes": 41916
+    },
+    {
+      "path": "pepe.toml",
+      "sha256": "89bd8f14757ea09bc53e8ef5c4ea739a443ea7bc177c4ecd9529275142cf35c3",
+      "bytes": 35661
+    },
+    {
+      "path": "petrica.toml",
+      "sha256": "d8f039bc73d38637277377dee9afe901091a035f41e70cc6276514c53b0d6b6b",
+      "bytes": 36713
+    },
+    {
+      "path": "ramona.toml",
+      "sha256": "f8c23a4d3973adc82289ce61db161a6c54eb632a81aecc70c461ee8516fa81cb",
+      "bytes": 25289
+    },
+    {
+      "path": "robert.toml",
+      "sha256": "ee8c25cf454bd0ef561423fd17aee0262e11de60d6aabaac82b3f37a3c24b831",
+      "bytes": 37848
+    },
+    {
+      "path": "rocky.toml",
+      "sha256": "7f86634c94b9e3859dbfa0472286ae0cab50e11407e49882e9b805f54ac83298",
+      "bytes": 23865
+    },
+    {
+      "path": "sorin.toml",
+      "sha256": "49dafb9f05ac82ff4d7b07eae1230e8e210e39ce326229c1481e6a859ee1b3eb",
+      "bytes": 18548
+    },
+    {
+      "path": "tudor.toml",
+      "sha256": "1ad9cd27ca96dc952e3f54ad2785f27081dad622497474a54d690325d1050db1",
+      "bytes": 24550
+    },
+    {
+      "path": "vali.toml",
+      "sha256": "5a3073295a02f1bf84464fdc5fc94db1d239e1e8b308e2efec8c391cad3b0ea9",
+      "bytes": 43332
+    },
+    {
+      "path": "veronica.toml",
+      "sha256": "1bb777050f8fb960d75e2d4debeb4d56cfb9a6a0a9fa603a97b094d264ed6a7c",
+      "bytes": 24773
+    },
+    {
+      "path": "victor.toml",
+      "sha256": "8d30e315f0031976fb7a09369ae9baa9efe6acb2b7bf62886ebb422c84d9c37b",
+      "bytes": 33800
+    }
+  ],
+  "excluded_categories": [
+    "private Git history",
+    "raw research",
+    "raw upstream marketing source corpus",
+    "backups",
+    "case and execution journals",
+    "SQLite and operational stores",
+    "credentials and personal configuration",
+    "private client forms and correspondence",
+    "company binary documents and archives"
+  ]
+}

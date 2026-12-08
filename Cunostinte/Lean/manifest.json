@@ -1,0 +1,53 @@
+{
+  "name": "Seevice Lean knowledge library",
+  "agent": "Bella",
+  "checked_on": "2026-11-09",
+  "content": "Original procedures, templates, labeled examples and source catalog",
+  "files": [
+    {
+      "path": "cazuri-si-instrumente.md",
+      "sha256": "57dfc2b59d587f76030bc44e948e9022fa40d78a5c5303c867109d2af65e76e6",
+      "bytes": 5277
+    },
+    {
+      "path": "diagnostic-si-metode.md",
+      "sha256": "3a7dfbe9dec921644f0b07240a7387dc16daece59550711d5069e2012c4c5d04",
+      "bytes": 5503
+    },
+    {
+      "path": "index.md",
+      "sha256": "fd334579e2b3aa60560cd86dd2034b605ff7e5361fa19f800fe8de3fc4ddcecc",
+      "bytes": 1587
+    },
+    {
+      "path": "livrare-si-sustinere.md",
+      "sha256": "f8b2a39abb31440693faa5b9e582e1632127c48d1add2794362df838d297f7bb",
+      "bytes": 6242
+    },
+    {
+      "path": "masurare-si-beneficii.md",
+      "sha256": "43271766022a2041e0b1b428b16e9f7fd8e903c4a6a57715347e6314a644ec3b",
+      "bytes": 6547
+    },
+    {
+      "path": "sabloane.md",
+      "sha256": "cbf6a72da2b867cdeeaa03cb8bc9f6403d926320ab46d9a6b42dfc60877c205d",
+      "bytes": 3283
+    },
+    {
+      "path": "surse.json",
+      "sha256": "4703b062ccd891ed76c29e70d19f17af530ef2164469380a5c27f62c98e71154",
+      "bytes": 23847
+    }
+  ],
+  "manifest_self_hash": "excluded; external cloud confirmation identifies saved manifest",
+  "default_use": "read relevant saved modules; targeted gap checks only",
+  "model_training_RAG_or_cloud_runtime_activated": false,
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

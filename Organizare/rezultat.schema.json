@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Seevice result packet",
+  "type": "object",
+  "required": [
+    "case_id",
+    "task_id",
+    "brief_version",
+    "agent_id",
+    "mandate_ref",
+    "state",
+    "artifacts",
+    "evidence",
+    "missing_information",
+    "next_responsible"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brief_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agent_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mandate_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "state": {
+      "enum": [
+        "prepared",
+        "awaiting_information",
+        "awaiting_approval",
+        "handed_off",
+        "received",
+        "in_progress",
+        "verification_pending",
+        "verified",
+        "accepted",
+        "suspended",
+        "stop_unconfirmed",
+        "effect_uncertain",
+        "failed",
+        "closed"
+      ]
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "artifact_id",
+          "revision",
+          "reference"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_responsible": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "actual_external_effects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "intent_id",
+          "operation",
+          "effect_state",
+          "evidence_ref"
+        ],
+        "properties": {
+          "intent_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "effect_state": {
+            "enum": [
+              "not_executed",
+              "confirmed",
+              "uncertain"
+            ]
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "project_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

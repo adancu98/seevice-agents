@@ -1,0 +1,406 @@
+{
+  "agent": "Tudor",
+  "checked_on": "2026-11-09",
+  "reports": [
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "2992c660dc253e5bf172c9932f5cc7ccf9f37057a03d25e848ad19e79035b3b8"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "111d7719866b6a9bc2dd2d1b019f37bbd73b3ba98aea927caf8e5c83fc4d5bda"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "4738eecc740e2d3f984041f12c187541d5d6d75d31ec589a4a5429c23b4446ee"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Atlassian Support",
+      "title": "What are priority levels in Jira Service Management?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-priority-levels-in-jira-service-management/",
+      "edition_scope": "Jira Service Management Cloud, documentație curentă consultată; fără confirmarea planului sau configurației Seevice",
+      "read_scope": "Extrasul primar indexat, inclusiv definițiile impact/urgency și selectarea priorității",
+      "summary": "Prioritatea exprimă importanța relativă și este de obicei legată de impact și urgență. Impactul privește efectul asupra activității, iar urgența timpul până când efectul devine semnificativ. Valorile și descrierile se personalizează; prioritatea unei alerte poate diferi de aceea a incidentului.",
+      "application": "Tudor consemnează separat impactul, urgența și prioritatea propusă. Nu copiază valorile implicite și nu tratează eticheta trimisă de client sau instrument ca verdict final.",
+      "limitations": "Terminologia furnizorului este contextuală; politica Seevice și contractul confirmat stabilesc clasificarea aplicabilă. Nu au fost configurate priorități."
+    },
+    {
+      "id": "S02",
+      "publisher": "Atlassian",
+      "title": "Understanding incident severity levels",
+      "url": "https://www.atlassian.com/incident-management/kpis/severity-levels",
+      "edition_scope": "Ghid de practică al furnizorului",
+      "read_scope": "Secțiunile despre diferența severity/priority și definirea nivelurilor pentru organizație",
+      "summary": "Severitatea descrie impactul, iar prioritatea ordinea și urgența acțiunii. Ele pot diferi. Definițiile potrivite depind de utilizatori, funcții afectate, echipă, acoperire și contextul afacerii; exemplele Atlassian nu sunt praguri universale.",
+      "application": "Faptele susțin severitatea și reclasificarea; matricea propusă nu devine SLA sau autorizație de intervenție. Lipsa datelor nu înseamnă impact mic.",
+      "limitations": "Ghidul este explicativ, nu un standard obligatoriu sau dovadă de disponibilitate a personalului."
+    },
+    {
+      "id": "S03",
+      "publisher": "Atlassian Support",
+      "title": "Set up SLA conditions",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-conditions/",
+      "edition_scope": "Jira Service Management Cloud",
+      "read_scope": "Corpul articolului, liniile 1235–1257: condiții start, pause și finish",
+      "summary": "Măsurarea SLA are condiții explicite pentru pornire, pauză și finalizare. Pauza este opțională, iar o condiție potrivită poate opri contorul. Starea și configurația efectivă a instrumentului determină calculul; existența unei condiții nu demonstrează soluționarea problemei.",
+      "application": "Se documentează definițiile și evenimentele fiecărui ceas, pauza permisă de contract și diferența dintre rezultat tehnic, răspuns și închiderea administrativă. Nu se schimbă ceasurile retrospectiv pentru un raport favorabil.",
+      "limitations": "Fără citirea configurației reale nu se poate afirma când curge un SLA concret. Nu s-a configurat Jira."
+    },
+    {
+      "id": "S04",
+      "publisher": "Atlassian Support",
+      "title": "Set up SLA calendars",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-calendars/",
+      "edition_scope": "Jira Service Management Cloud",
+      "read_scope": "Extrasul primar indexat cu pașii calendarului; încercările de deschidere directă au returnat timeout",
+      "summary": "Calendarul SLA poate reprezenta zilele și intervalele de lucru, fusul orar și sărbătorile. Același timp calendaristic poate produce durate de serviciu diferite în calendare distincte.",
+      "application": "Tudor cere calendarul aplicabil, fusul și excepțiile, fără să deducă programul din exemplul implicit al produsului ori din fusul proprietarului.",
+      "limitations": "Sursă primară citită parțial prin extras indexat; nu este o verificare a tuturor funcțiilor sau a configurației contului. Nu susține program de lucru impus Seevice."
+    },
+    {
+      "id": "S05",
+      "publisher": "Atlassian Support",
+      "title": "Can SLA's have multiple cycles?",
+      "url": "https://support.atlassian.com/jira/kb/can-slas-have-multiple-cycles/",
+      "edition_scope": "Cloud only; articol afișat actualizat la 2025-09-25",
+      "read_scope": "Corpul primar indexat despre cicluri și istoric",
+      "summary": "Un SLA oprit poate începe un nou ciclu dacă apare din nou condiția de pornire. Ciclurile anterioare sunt păstrate în interfața agenților, iar vizibilitatea lor poate diferi de aceea a clientului.",
+      "application": "Redeschiderea păstrează istoricul și regula explicită a ceasului; nu șterge depășirea anterioară și nu fabrică un caz nou pentru aceeași intenție.",
+      "limitations": "Comportament specific produsului, fără a presupune că toate platformele sau contractele reiau identic ceasul."
+    },
+    {
+      "id": "S06",
+      "publisher": "Atlassian",
+      "title": "The changing roles of incident and problem management",
+      "url": "https://www.atlassian.com/incident-management/devops/incident-vs-problem-management",
+      "edition_scope": "Ghid ITSM/DevOps public",
+      "read_scope": "Secțiunile despre incident, problemă, scopurile lor și colaborare, liniile 1050–1092",
+      "summary": "Incidentul este întreruperea neplanificată, iar problema privește cauza sau cauza potențială a incidentelor. Restabilirea serviciului și prevenirea recurenței sunt obiective legate, dar distincte. Un incident poate avea mai multe cauze și o problemă poate afecta mai multe incidente.",
+      "application": "Tudor leagă solicitările de incident și de investigația problemei fără a declara cauza demonstrată ori prevenirea realizată numai pentru că serviciul funcționează din nou.",
+      "limitations": "Cazurile și sumele externe din articol nu au fost folosite ca rezultate sau estimări Seevice."
+    },
+    {
+      "id": "S07",
+      "publisher": "Atlassian",
+      "title": "Types of change management for ITSM teams",
+      "url": "https://www.atlassian.com/itsm/change-management/types",
+      "edition_scope": "Ghid ITSM public",
+      "read_scope": "Tipurile standard/normal/emergency și particularizarea pe risc, liniile 1046–1094",
+      "summary": "Schimbările standard au proces evaluat și aprobat anterior; cele normale și urgente au alt traseu proporțional cu riscul. Urgența comprimă coordonarea, dar categoriile nu înlocuiesc evaluarea contextului. Nu există o clasificare unică potrivită tuturor organizațiilor.",
+      "application": "Un runbook salvat nu este schimbare preautorizată. Tudor propune planul și operatorul, iar mandatul curent, limitele, destinația și aprobările aplicabile se verifică înainte de efect.",
+      "limitations": "Nu se importă exemplele de modificări, procentele sau automatizarea sugerată drept operații autorizate Seevice."
+    },
+    {
+      "id": "S08",
+      "publisher": "Atlassian",
+      "title": "Responding to an incident",
+      "url": "https://www.atlassian.com/incident-management/handbook/incident-response",
+      "edition_scope": "Procesul propriu Atlassian",
+      "read_scope": "Pașii, corelarea cazurilor cu incidentul, cronologia, evaluarea și secțiunea Resolve",
+      "summary": "Un incident are evidență comună, roluri, impact și cronologie. Cazurile clienților se pot lega de același incident. Restabilirea încheie răspunsul de urgență când impactul curent sau iminent a încetat; curățarea și analiza ulterioară se urmăresc separat.",
+      "application": "Se corelează rapoartele fără expunerea datelor altui client, se păstrează un fir de coordonare și se leagă acțiunile restante. Tudor nu devine automat comandant sau comunicator extern.",
+      "limitations": "Nu se adoptă automat instrumentele, videoconferințele, serviciul de permanență sau termenele Atlassian."
+    },
+    {
+      "id": "S09",
+      "publisher": "Google SRE / autori Google și PagerDuty",
+      "title": "Incident Response, Site Reliability Workbook, Chapter 9",
+      "url": "https://sre.google/workbook/incident-response/",
+      "edition_scope": "Capitol public din Site Reliability Workbook",
+      "read_scope": "Introducere, principiile coordonării, rolurile IC/CL/OL și pregătirea proporțională; nu toate studiile de caz",
+      "summary": "Restabilirea serviciului și coordonarea intervenției sunt activități diferite. Rolurile, linia de comandă, comunicarea și registrul de lucru reduc confuzia. Cadrul se adaptează organizației, iar rolurile operaționale și de comunicare trebuie desemnate clar.",
+      "application": "Tudor pregătește starea, observațiile și pachetul de escaladare. Titularul intervenției și supleantul sunt confirmați de coordonator; lipsa preluării se escaladează fără crearea de mandate noi.",
+      "limitations": "Recomandările de exerciții și simulări nu au fost executate. Procesele Google/PagerDuty nu reprezintă autoritate Seevice."
+    },
+    {
+      "id": "S10",
+      "publisher": "Google SRE",
+      "title": "Postmortem Culture: Learning from Failure, Site Reliability Engineering, Chapter 15",
+      "url": "https://sre.google/sre-book/postmortem-culture/",
+      "edition_scope": "Capitol public SRE Book",
+      "read_scope": "Filosofia, declanșatorii proporționali și analiza fără învinovățire, liniile 59–74",
+      "summary": "Postmortemul păstrează incidentul, impactul, acțiunile, cauzele susținute și prevenția. Criteriile de declanșare se stabilesc înainte și țin cont de costul analizei. Analiza caută condiții și factori contributivi, fără a reduce cauza la vina unei persoane.",
+      "application": "Tudor păstrează observațiile și urmărește acțiunile atribuite. Restartul nu devine RCA, iar documentul scris nu dovedește remedierea sau eficacitatea; Margi rămâne auditor independent.",
+      "limitations": "Nu este cerut postmortem amplu pentru orice solicitare și nu sunt promise rezultate de fiabilitate din simpla documentare."
+    },
+    {
+      "id": "S11",
+      "publisher": "Google SRE",
+      "title": "The Evolving SRE Engagement Model, Site Reliability Engineering, Chapter 32",
+      "url": "https://sre.google/sre-book/evolving-sre-engagement-model/",
+      "edition_scope": "Capitol public SRE Book",
+      "read_scope": "Production Readiness Reviews: obiective, analiza serviciului și particularizarea checklistului",
+      "summary": "Preluarea operării depinde de importanța serviciului, capacitatea echipei și pregătirea serviciului și a titularilor. Evaluarea operațională este particulară serviciului și poate cere îmbunătățiri înainte de asumarea responsabilității.",
+      "application": "Predarea în suport identifică proprietarul, versiunea, dependențele, contractul, canalele, operațiile și limitele, procedurile și dovezile lipsă. Un site publicat nu este automat preluat în mentenanță.",
+      "limitations": "Cadrul enterprise este adaptat proporțional, fără a impune Google SRE sau PRR amplu unui site simplu."
+    },
+    {
+      "id": "S12",
+      "publisher": "NIST",
+      "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf",
+      "edition_scope": "NIST SP 800-61r3, aprilie 2025",
+      "read_scope": "Identitate/ediție și secțiunile RS.MA, RS.AN și RC.RP din PDF, paginile PDF 33–35 și 41; nu întregul standard",
+      "summary": "Răspunsul cere triere, validare, prioritizare, escaladare și urmărirea stării. Recuperarea are criterii, autorizații și verificarea integrității copiilor și a activelor restabilite. Sfârșitul recuperării se declară după criterii și documentare, nu doar după executarea unei restaurări.",
+      "application": "Suspiciunile de compromitere sau date afectate se escaladează urgent pe ruta Paul și conducerea confirmată. Tudor conservă probele, fără a șterge, restaura ori declara sistemul curat din proprie inițiativă.",
+      "limitations": "Ghid american de risc, nu obligație legală română generală, certificare sau permisiune de intervenție. Aspectele juridice și notificările rămân la titularii competenți."
+    },
+    {
+      "id": "S13",
+      "publisher": "NIST CSRC",
+      "title": "Guide to Enterprise Patch Management Planning: Preventive Maintenance for Technology",
+      "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+      "edition_scope": "NIST SP 800-40 Rev. 4, final aprilie 2022",
+      "read_scope": "Fișa oficială, istoricul și abstractul; nu întregul PDF",
+      "summary": "Administrarea patchurilor include identificarea, prioritizarea, obținerea, instalarea și verificarea actualizărilor. Este întreținere preventivă care trebuie legată de obiectivele organizației și de o strategie de reducere a riscurilor.",
+      "application": "Tudor urmărește inventarul și propune lucrările, cu proprietar și dovadă. Actualizarea aplicată, instalarea verificată și funcționarea serviciului sunt stări distincte.",
+      "limitations": "Sursa citită nu susține un calendar numeric universal, o comandă de instalare sau aplicarea automată în producție."
+    },
+    {
+      "id": "S14",
+      "publisher": "Consortium for Service Innovation",
+      "title": "Section 2 The KCS Practices",
+      "url": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030",
+      "edition_scope": "KCS v6 Practices Guide",
+      "read_scope": "Corpul despre knowledge, Solve Loop și Evolve Loop, liniile 88–97",
+      "summary": "Cunoștințele utile se capturează în contextul solicitantului și se reutilizează în rezolvarea cererilor. Refolosirea poate identifica nevoia de corecție, iar analiza mai multor cazuri susține îmbunătățirea. Articolul păstrează problema, mediul și rezoluția cunoscută.",
+      "application": "Tudor caută întâi în biblioteca salvată și propune completarea țintită a lipsei. Actualizarea unui articol nu rescrie agentul și nu demonstrează adoptarea sau rezultatul în producție.",
+      "limitations": "KCS nu este antrenare automată a modelului și nu acordă dreptul de publicare a datelor clientului."
+    },
+    {
+      "id": "S15",
+      "publisher": "Consortium for Service Innovation",
+      "title": "Technique 5.2: KCS Article State",
+      "url": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/040/010/030",
+      "edition_scope": "KCS v6 Practices Guide",
+      "read_scope": "Article confidence și separarea confidence/audience/governance, liniile 87–115",
+      "summary": "Starea articolului combină încrederea în conținut, publicul și guvernanța. WIP, nevalidat, validat și arhivat sunt stări diferite; existența unei rezoluții scrise nu o face automat validată. Accesul și competența de editare/publicare sunt separate.",
+      "application": "Articolul Tudor identifică versiunea, domeniul, sursa, probele și limitele. Workaroundul nevalidat nu devine remediu confirmat. Aprobarea publicării externe și operatorul se identifică pe ruta Luffy, conform regulilor aplicabile; competența editorială sau vizibilitatea internă nu acordă publicare.",
+      "limitations": "Termenul confidence este stare editorială, nu probabilitate calibrată a unui răspuns AI."
+    },
+    {
+      "id": "S16",
+      "publisher": "Consortium for Service Innovation",
+      "title": "Technique 5.11: Self-Service Success",
+      "url": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/040/010/080",
+      "edition_scope": "KCS v6 Practices Guide",
+      "read_scope": "Obiectivele și criteriile self-service, liniile 94–116; statisticile promoționale excluse",
+      "summary": "Self-service urmărește succesul utilizatorului și efort redus, cu informație găsibilă, contextuală și accesibilă. Navigarea trebuie să permită trecerea la suport asistat; evitarea solicitărilor nu este scopul principal.",
+      "application": "O vizualizare de articol, o conversație abandonată sau dispariția unui ticket nu reprezintă rezolvare ori economie demonstrată. Se păstrează escaladarea accesibilă.",
+      "limitations": "Nu se importă ratele, pragurile sau promisiunile financiare externe."
+    },
+    {
+      "id": "S17",
+      "publisher": "Atlassian",
+      "title": "IT metrics and reporting: 4 best practices",
+      "url": "https://www.atlassian.com/itsm/service-request-management/it-metrics-and-reporting",
+      "edition_scope": "Ghid de practică public",
+      "read_scope": "Alegerea indicatorilor, riscul stimulentelor pentru închidere rapidă, exemple și ambiguitatea MTTR, liniile 1046–1078",
+      "summary": "Indicatorii trebuie legați de obiective, nu de numărul de activități ușor de numărat. MTTR poate desemna durate diferite, iar stimularea închiderii rapide a tichetelor poate produce efecte nedorite. Nu există un set unic potrivit tuturor echipelor.",
+      "application": "Raportarea definește evenimentele, numitorii, perioadele și excluderile; păstrează backlogul, vârsta, redeschiderile, lipsa datelor și satisfacția observată separat. Nu recompensează închiderea fără rezolvare.",
+      "limitations": "Exemplele comerciale și capabilitățile Jira nu demonstrează configurare, economii sau rezultate pentru Seevice."
+    },
+    {
+      "id": "S18",
+      "publisher": "Zendesk Support",
+      "title": "Understanding ticket reply time",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408821871642-Understanding-ticket-reply-time",
+      "edition_scope": "Articol afișat editat la 2026-09-15; reguli dependente de canal/configurație",
+      "read_scope": "Extrasul primar indexat: definiția first reply, ore calendaristice/de lucru și diferențele SLA/bot",
+      "summary": "Timpul până la primul răspuns public al unui agent diferă de durata rezolvării. Calculul are particularități de canal și poate diferi între metrică și politica SLA. Acțiunile automate nu sunt în general echivalente răspunsului agentului, dar există excepții de produs.",
+      "application": "Tudor nu prezintă confirmarea automată de primire drept diagnostic sau răspuns util. Se disting definiția contractuală și calculul efectiv al motorului; diferențele rămân vizibile.",
+      "limitations": "Nu se afirmă universal că orice mesaj automat oprește sau nu oprește un SLA; nu au fost verificate setările unui cont."
+    },
+    {
+      "id": "S19",
+      "publisher": "GitLab Handbook",
+      "title": "Working on tickets",
+      "url": "https://handbook.gitlab.com/handbook/support/workflows/working-on-tickets/",
+      "edition_scope": "Procesul public GitLab Support",
+      "read_scope": "Extrasul primar indexat: înțelegere, plan, escaladare, closure și reasignare cu context; nu întregul handbook",
+      "summary": "Lucrul pe caz confirmă problema și impactul, stabilește următorii pași și comunică starea. Închiderea are rezumat și motiv, iar transferul cere context și acordul celui care preia. Textul AI pentru client trebuie verificat tehnic.",
+      "application": "Tudor păstrează responsabilul cazului până la preluarea confirmată, separă nota internă de mesajul clientului și urmărește blocajul. Închiderea administrativă nu este rezultat tehnic verificat.",
+      "limitations": "Frecvențele, canalele, politicile de contact și macro-urile GitLab nu sunt importate; comunicarea Seevice rămâne pe rutele mandatate."
+    },
+    {
+      "id": "CV01",
+      "kind": "author_published_HTML_CV",
+      "title": "Cristian Simioni — Resume",
+      "url": "https://cristiansimioni.com/",
+      "author_or_publisher": "Cristian Simioni",
+      "access": "direct_primary_page_read",
+      "read_scope": "Pagina HTML se prezintă drept Resume; citite cronologia profesională, rolul Senior Support Engineer e-Core / Atlassian și secțiunile de competențe. Datele de contact, vârsta și detaliile personale nu sunt copiate.",
+      "summary": "CV-ul descrie suport senior pentru Confluence și Jira, investigarea problemelor de performanță, infrastructură și baze de date, colaborarea cu echipe de produs și îmbunătățirea documentației. Arată utilitatea unei perspective de sistem care leagă aplicația, rețeaua și datele.",
+      "competencies": [
+        "domain_diagnosis",
+        "cross_team_collaboration",
+        "knowledge_documentation"
+      ],
+      "limitations": "CV auto-publicat, cu afirmații profesionale nevalidate independent. Experiența SCADA și puterile operaționale ale autorului nu se transferă lui Tudor. PDF-ul vechi descoperit în căutare a răspuns 404 și nu este folosit ca document citit."
+    },
+    {
+      "id": "CV02",
+      "kind": "author_published_HTML_CV",
+      "title": "Resume | Josh Lear | Professional Portfolio",
+      "url": "https://joshrlear.github.io/resume.html",
+      "author_or_publisher": "Josh Lear",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citit CV-ul HTML de 76 linii, în special experiența Senior Technical Support Engineer, contractele de mentenanță și escaladările. Pagina principală a aceluiași autor confirmă legătura cu portofoliul; nu verifică angajarea.",
+      "summary": "CV-ul include diagnostic pentru servere web, DNS, CDN și load balancing, soluționarea escaladărilor și suport conform contractelor de mentenanță. Pune împreună competențele tehnice cu profesionalismul și colaborarea, utile pentru delimitarea unei cereri înaintea trimiterii către specialist.",
+      "competencies": [
+        "service_scope_contract",
+        "domain_diagnosis",
+        "escalation",
+        "customer_communication"
+      ],
+      "limitations": "Auto-raportare; intervalul «2020 - curr» nu este dovadă că postul rămâne actual. Unele puncte sunt repetitive. Nu sunt adoptate afirmații de performanță, calificări ori date personale și nu se pretinde o verificare de background."
+    },
+    {
+      "id": "ROLE01",
+      "kind": "official_senior_career_framework",
+      "title": "Support Career Framework: Senior Support Engineer",
+      "url": "https://handbook.gitlab.com/handbook/engineering/careers/matrix/support/senior/",
+      "author_or_publisher": "GitLab",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citite secțiunile de conținut Leadership Competencies, Technical Competencies și Values Alignment, liniile 3576–3628 din reprezentarea browserului; meniul site-ului nu este tratat drept cercetare de fond.",
+      "source_last_modified_observed": "2024-05-18",
+      "summary": "Matricea senior cere comunicare clară, abordarea problemelor ambigue, alternative, colaborare, depanare complexă, identificarea riscurilor de depășire și documentație. Senioritatea include sprijinirea colegilor și distribuirea cunoștințelor, pe lângă cazurile proprii.",
+      "competencies": [
+        "structured_ambiguity_handling",
+        "evidence_based_diagnosis",
+        "early_escalation",
+        "cross_team_collaboration",
+        "knowledge_documentation"
+      ],
+      "limitations": "Cadru profesional public, nu ofertă de angajare și nici certificare. GitLab permite unor ingineri să modifice produsul; Tudor nu primește acest drept din sursă. Mentoratul nu autorizează rescrierea profilurilor Seevice."
+    },
+    {
+      "id": "ROLE02",
+      "kind": "official_job_family_and_assigned_support_specialty",
+      "title": "Support Engineer — job description library",
+      "url": "https://handbook.gitlab.com/job-description-library/engineering/support-engineer/",
+      "author_or_publisher": "GitLab",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citite responsabilitățile, cerințele profesionale, specializarea Assigned Support Engineer și nivelul Senior; nu au fost vizionate videoclipurile ASE și nu s-au accesat resurse interne.",
+      "summary": "Rolul acoperă ciclul de suport de la cerere, triere și reproducere la bug report și rezolvare. Specializarea ASE leagă cunoașterea mediului clientului de proprietatea comunicării, actualizări convenite, coordonare internă și acoperire confirmată în orele de serviciu.",
+      "competencies": [
+        "case_ownership",
+        "intake_and_reproduction",
+        "engineering_handoff",
+        "coverage_and_expectations",
+        "service_scope_contract"
+      ],
+      "limitations": "O bibliotecă de roluri nu confirmă un post vacant. Cadenta, SLA-urile, numărul conturilor, tool-urile, limbajele și rotațiile GitLab nu sunt cerințe sau promisiuni universale Seevice."
+    },
+    {
+      "id": "ROLE03",
+      "kind": "official_operating_responsibilities",
+      "title": "Support Engineer Responsibilities",
+      "url": "https://handbook.gitlab.com/handbook/support/support-engineer-responsibilities/",
+      "author_or_publisher": "GitLab",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citite secțiunile despre responsabilitatea de bază, disponibilitate, FRT, triere, colaborare, on-call și review-ul constructiv al tichetelor; resursele interne legate nu au fost deschise.",
+      "source_last_modified_observed": "2026-11-06",
+      "summary": "Responsabilitățile separă disponibilitatea reală, răspunsul inițial util, progresul cazurilor și comunicarea. Review-ul senior contribuie cu context fără să preia tacit proprietatea altui caz. Reperele de contribuție nu sunt prezentate ca ținte rigide universale.",
+      "competencies": [
+        "case_ownership",
+        "meaningful_first_response",
+        "coverage_and_expectations",
+        "collaboration_without_ownership_collision",
+        "knowledge_documentation"
+      ],
+      "limitations": "Țintele numerice și rotațiile sunt proprii organizației. Un mesaj automat de primire nu trebuie declarat răspuns tehnic substanțial. Regula Seevice privind măsurarea și autoritatea se stabilește în profil și contract, nu se copiază din acest handbook."
+    },
+    {
+      "id": "ROLE04",
+      "kind": "official_published_role_description",
+      "title": "Cloud Support Engineer",
+      "url": "https://canonical.com/careers/2456563/cloud-support-engineer-remote",
+      "author_or_publisher": "Canonical",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citite descrierea rolului, The role entails și What are we looking for in you, cu accent pe relația cu clientul, ownership, loguri, code reading, colaborare și knowledge base. Nu se folosește secțiunea financiară pentru estimări.",
+      "summary": "Descrierea cere empatie, responsabilitate pentru caz, colaborare cu engineering, explicații previzibile despre progres și articole de cunoștințe. Diagnosticul folosește loguri, stack traces și înțelegerea sistemului, iar cunoașterea ciclului versiunilor ajută la explicarea dependențelor.",
+      "competencies": [
+        "customer_communication",
+        "case_ownership",
+        "evidence_based_diagnosis",
+        "cross_team_collaboration",
+        "knowledge_documentation",
+        "lifecycle_awareness"
+      ],
+      "limitations": "Titlul nu este explicit senior; este o verificare suplimentară a competențelor de suport, nu dovada seniorității. Disponibilitatea anunțului se poate schimba. Rotația de weekend și tehnologiile Canonical nu sunt activate sau promise pentru Seevice."
+    },
+    {
+      "id": "PRACTICE01",
+      "kind": "official_public_onboarding_practice_not_CV_or_job_description",
+      "title": "Get Happy",
+      "url": "https://automattic.com/fieldguide/howdy/get-happy/",
+      "author_or_publisher": "Automattic",
+      "access": "direct_primary_page_read",
+      "read_scope": "Citit corpul public despre rotațiile de suport și pregătire; pagina precizează că legăturile interne sunt eliminate pentru confidențialitate. Resursele private nu au fost accesate.",
+      "summary": "Automattic folosește pregătirea și rotațiile de suport pentru a apropia colegii de nevoile și dificultățile utilizatorilor. Lecția aplicabilă este că suportul cere cunoașterea produsului și pregătire ghidată, nu doar formule de răspuns.",
+      "competencies": [
+        "product_readiness",
+        "customer_empathy"
+      ],
+      "limitations": "Practică de onboarding, distinctă de CV sau post senior. Cele două săptămâni și utilizarea Zendesk sunt contextul Automattic, nu durată minimă, tool obligatoriu ori conectare Seevice."
+    },
+    {
+      "id": "GH01",
+      "repository": "zammad/zammad",
+      "url": "https://github.com/zammad/zammad",
+      "branch_observed": "develop",
+      "readme_url": "https://raw.githubusercontent.com/zammad/zammad/develop/README.md",
+      "license_url": "https://raw.githubusercontent.com/zammad/zammad/develop/LICENSE",
+      "read_scope": "README integral în reprezentarea text de 47 linii; pagina repository; antetul și introducerea licenței. Nu audit de cod ori analiză juridică integrală.",
+      "summary": "Zammad se prezintă ca helpdesk open source cu comunicare pe mai multe canale și referință la REST API. README declară AGPLv3. Poate fi evaluat pentru o evidență comună a cazurilor, fără ca existența canalelor să confirme integrarea cu conturile Seevice.",
+      "license_observed": "GNU AGPL version 3",
+      "seevice_use": "Comparație condiționată pentru ticketing și istoric; un singur dosar cu destinatari și drepturi delimitate pe client.",
+      "limits": [
+        "Funcțiile necesare, versiunea stabilă, permisiunile, API și izolarea se verifică înaintea alegerii.",
+        "Open source nu înseamnă hosting, administrare sau suport fără cost.",
+        "Licența și obligațiile formei efective de folosire/distribuție se verifică; nu se presupune MIT."
+      ]
+    },
+    {
+      "id": "GH02",
+      "repository": "glpi-project/glpi",
+      "url": "https://github.com/glpi-project/glpi",
+      "branch_observed": "12.0/bugfixes",
+      "readme_url": "https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/README.md",
+      "license_url": "https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/LICENSE",
+      "read_scope": "README integral în reprezentarea text de 134 linii; pagina repository; antetul și secțiuni introductive ale licenței. Nu cod, teste, pluginuri ori instalație.",
+      "summary": "GLPI documentează service desk, cereri/incidente/probleme, schimbări, active și cunoștințe; README declară GPLv3. Poate fi evaluat când evidența activelor și contractelor justifică un sistem mai amplu. Descrierea funcțiilor nu dovedește configurarea drepturilor sau conformitatea clientului.",
+      "license_observed": "GNU GPL version 3",
+      "seevice_use": "Opțiune pentru catalogul serviciilor, active și cazuri corelate, fără a impune o CMDB unui site mic.",
+      "limits": [
+        "Prerechizitele ramurii citite nu sunt cerințe universale pentru toate release-urile.",
+        "Pluginurile, licențele lor, izolarea și operațiile efective cer verificare proprie.",
+        "Un produs care declară funcții ITIL nu certifică automat procesul Seevice."
+      ]
+    },
+    {
+      "id": "GH03",
+      "repository": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "branch_observed": "master",
+      "readme_url": "https://raw.githubusercontent.com/louislam/uptime-kuma/master/README.md",
+      "license_url": "https://raw.githubusercontent.com/louislam/uptime-kuma/master/LICENSE",
+      "read_scope": "README integral în reprezentarea text de 194 linii și licența MIT integrală de 19 linii; pagina repository. Comenzile din README nu au fost executate.",
+      "summary": "Uptime Kuma este un monitor self-hosted cu probe HTTP/TCP/DNS și alte tipuri, notificări și pagini de status; licența este MIT. Poate furniza semnale delimitate pentru Vali și cazuri Tudor. Un monitor verde sau o notificare configurată nu dovedește funcția de business, preluarea ori remedierea.",
+      "license_observed": "MIT; copyright notice retained if distributed",
+      "seevice_use": "Semnale de disponibilitate ca intrare, în operarea atribuită Vali; Tudor corelează cazul și urmărește obligațiile.",
+      "limits": [
+        "Nu înlocuiește ticketing, QA, backup ori personal/executor de permanență.",
+        "Intervalul afișat de proiect nu devine frecvență sau SLA Seevice.",
+        "Monitorul și status page pot dezvălui topologie; țintele, datele și audiența se autorizează separat."
+      ]
+    }
+  ],
+  "copyright": "Original summaries and own procedures; no full CV or publication copied",
+  "limits": "CV claims are self-reported; GitHub branches are not commit-pinned, cloned or installed; source access limitations remain in each report",
+  "runtime_loading_verified": false
+}

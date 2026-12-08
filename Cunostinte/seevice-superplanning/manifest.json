@@ -1,0 +1,120 @@
+{
+  "domain": "Seevice product and feature planning",
+  "skill_name": "seevice-superplanning",
+  "revision": "2026-11-11",
+  "content_kind": "original Seevice planning adapter and templates",
+  "upstream_repository": "https://github.com/lucianghinda/superplanning",
+  "upstream_commit": "010a9c3d11ff593078fbd8f2f0eaeadbc453e0e5",
+  "provenance": "../../PUBLIC_EXPORT.md#surse-excluse",
+  "provenance_sha256": null,
+  "license_claim_for_upstream": null,
+  "upstream_full_text_distributed_in_this_library": false,
+  "active_install_file_set": [
+    "SKILL.md",
+    "index.md",
+    "agents/openai.yaml",
+    "references/proces.md",
+    "references/roluri-si-predare.md",
+    "references/sabloane.md"
+  ],
+  "active_skill_target": "[LOCAL_AUTHORIZED_PATH]",
+  "files": [
+    {
+      "path": "NOTICE-gstack.md",
+      "sha256": "5740a08e6c0356ee3b74f22783364cb36230a413fccf471160db01fe8dbca2a6",
+      "bytes": 679
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "d62c80092e402504d6c6a96f7739c5fd63c1d64eaac286122a24a14bfcb3fa82",
+      "bytes": 3904
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "a6998790ecf76d2e2cf98f27611ee78d0465fe38fc3fc46b21438b6560aa2a91",
+      "bytes": 338
+    },
+    {
+      "path": "catalog-gstack.json",
+      "sha256": "360578f7e05b6211048a0c1b94f65c5cac456a15edea4aa3b097f2a7f66b7bb0",
+      "bytes": 993
+    },
+    {
+      "path": "gstack-provenienta.json",
+      "sha256": "7339a301856a466a29e540e4be1ea00e2bb355063e62cf11272e9c47507e1104",
+      "bytes": 10275
+    },
+    {
+      "path": "index.md",
+      "sha256": "5cd69c771bb62b2857811ad7bf3f30a491f0e323a18b8c74e74c27e00b9eb80f",
+      "bytes": 1525
+    },
+    {
+      "path": "licenses/gstack-MIT.txt",
+      "sha256": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+      "bytes": 1066
+    },
+    {
+      "path": "references/design-parcursuri.md",
+      "sha256": "931407b3ea0490c76a476d2eda35355079c96ad7a4b9670d55c851fb3197a01a",
+      "bytes": 3313
+    },
+    {
+      "path": "references/diagnostic-si-decizii.md",
+      "sha256": "49841bf9829bf34769723abcbb58c808ddbee9585167f20e5b11dea7107013d7",
+      "bytes": 3028
+    },
+    {
+      "path": "references/proces.md",
+      "sha256": "f4ee9cc39c391a7eba85761410a1df7abc63a78a97d4dd365394ea34d87ec2eb",
+      "bytes": 6676
+    },
+    {
+      "path": "references/review-solutie-si-predare.md",
+      "sha256": "d7fcd118ea98cc717f82af88b6f188943599fc19a41160cf4d8958a26905467b",
+      "bytes": 3594
+    },
+    {
+      "path": "references/roluri-si-predare.md",
+      "sha256": "2834b43a2eac48646c1503a06bc5673ae280b81f0b19166bae85fb61f643589b",
+      "bytes": 4728
+    },
+    {
+      "path": "references/sabloane.md",
+      "sha256": "4836bcd94d9f29171d7fa9517be5f974c269b54e8a5c45aed1139404817b6a1e",
+      "bytes": 3371
+    }
+  ],
+  "manifest_self_hash": "external receipt only to avoid circularity",
+  "default_use": "reuse scoped saved procedure and references; targeted research only for material gaps or decision-critical facts",
+  "implicit_invocation": true,
+  "primary_roles": [
+    "luffy",
+    "otto_schuster",
+    "darius",
+    "andrei",
+    "petrica"
+  ],
+  "cloud_executor_loading_verified": false,
+  "background_or_MCP_or_n8n_activated": false,
+  "capability_grants": false,
+  "gstack_adaptation": {
+    "date": "2026-11-11",
+    "upstream_commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+    "modules_added": 3,
+    "upstream_installed": false,
+    "new_authority_or_roles": false,
+    "runtime_loading": "existing_phase_selection_verified_in_isolated_tests_no_business_case_rerun",
+    "measured_efficacy": false,
+    "provenance": "gstack-provenienta.json",
+    "isolated_test_count": 113,
+    "profile_changes_in_this_revision": 5
+  },
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

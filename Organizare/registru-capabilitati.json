@@ -1,0 +1,210 @@
+{
+  "record_kind": "public_documentary_template_not_access_control",
+  "capability_evidence_dimensions": [
+    "declared",
+    "authorized",
+    "connected",
+    "available_in_current_runtime",
+    "relevantly_verified"
+  ],
+  "services": [
+    {
+      "service": "Pages",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "n8n Cloud",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Gmail",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Google Calendar",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Google Drive",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "GitHub",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Google Forms",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "AI cloud executor and durable task store",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Cloud development executor and hosting",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Continuous backups and service restore",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "SmartBill SPV",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Cloudflare security documentation",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "ChatGPT Codex plugin directory snapshot",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Data stores search indexes and embedding providers",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "AI models agent frameworks inference training and observability",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Document OCR extraction and validation providers",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "ERP platforms and functional implementation",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "CRM platforms lifecycle and marketing operations configuration",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Seevice curated knowledge library",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "SEO Search Console Business Profile and analytics tooling",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Organic content editorial platforms accessibility and rights documentation",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Emma GA4 Search Console n8n reporting and conversion loop",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Seevice Superplanning product and feature planning skill",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Seevice curated Marketing Skills library and local router",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "OpenAI API account",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Hostinger hosting",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "Google Workspace Admin",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    },
+    {
+      "service": "[BUSINESS_DOMAIN] DNS",
+      "status": "[VERIFY_IN_AUTHORIZED_ENVIRONMENT]",
+      "account": "[AUTHORIZED_ACCOUNT_REFERENCE]",
+      "mandate_required": true,
+      "runtime_verified": false
+    }
+  ],
+  "no_credentials_distributed": true,
+  "no_new_permissions_granted": true
+}

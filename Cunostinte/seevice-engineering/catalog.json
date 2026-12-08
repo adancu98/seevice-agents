@@ -1,0 +1,137 @@
+{
+  "revision": "2026-11-11",
+  "runtime_activation": false,
+  "modules": [
+    {
+      "id": "react-performanta-compozitie",
+      "title": "React și compoziție",
+      "agents": [
+        "mihail",
+        "pepe"
+      ],
+      "trigger": "Proiect React/Next.js; cereri, bundle, SSR/cache sau variante de componente.",
+      "path": "references/react-performanta-compozitie.md"
+    },
+    {
+      "id": "interfete-browser",
+      "title": "Interacțiuni și context",
+      "agents": [
+        "petrica",
+        "mihail",
+        "pepe"
+      ],
+      "trigger": "Formulare, navigare, filtre, dialoguri ori interfață mobilă.",
+      "path": "references/interfete-browser.md"
+    },
+    {
+      "id": "qa-browser",
+      "title": "QA în browser",
+      "agents": [
+        "neaemil",
+        "mihail",
+        "pepe"
+      ],
+      "trigger": "Verificare web delimitată; implementatorii doar pentru autoverificare.",
+      "path": "references/qa-browser.md"
+    },
+    {
+      "id": "vali-contract-workers",
+      "title": "Contract Workers",
+      "agents": [
+        "vali"
+      ],
+      "trigger": "Workers deja ales în arhitectură; compatibilitate cod, bindinguri și mediu.",
+      "path": "references/vali-contract-workers.md"
+    },
+    {
+      "id": "ioana-configurare-n8n",
+      "title": "Configurare n8n",
+      "agents": [
+        "ioana"
+      ],
+      "trigger": "Workflow atribuit; schema nodurilor, cardinalitatea și proveniența itemilor.",
+      "path": "references/ioana-configurare-n8n.md"
+    },
+    {
+      "id": "robert-postgres-compatibilitate",
+      "title": "Compatibilitate PostgreSQL",
+      "agents": [
+        "robert"
+      ],
+      "trigger": "PostgreSQL ales; driver/pooler, conexiuni, indecși, paginare ori migrare.",
+      "path": "references/robert-postgres-compatibilitate.md"
+    },
+    {
+      "id": "paul-revizie-diferentiala",
+      "title": "Revizie de securitate",
+      "agents": [
+        "paul"
+      ],
+      "trigger": "Diff identificat ori suspiciune concretă, cu arie și revizii confirmate.",
+      "path": "references/paul-revizie-diferentiala.md"
+    },
+    {
+      "id": "review-cod-si-probe",
+      "title": "Review de cod și probe",
+      "agents": [
+        "mihail",
+        "pepe",
+        "luffy"
+      ],
+      "trigger": "Diff atribuit, revizie de implementare sau alegerea verificărilor relevante.",
+      "path": "references/review-cod-si-probe.md",
+      "upstream_basis": "garrytan/gstack@0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "method_kind": "adapted_Seevice_procedure_no_upstream_executables"
+    },
+    {
+      "id": "qa-exploratorie",
+      "title": "QA din cerințe și observații",
+      "agents": [
+        "neaemil",
+        "luffy"
+      ],
+      "trigger": "Plan QA ori evaluarea probelor; explorarea executată cere adaptor și mandat disponibile.",
+      "path": "references/qa-exploratorie.md",
+      "upstream_basis": "garrytan/gstack@0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "method_kind": "adapted_Seevice_procedure_no_upstream_executables"
+    },
+    {
+      "id": "securitate-cu-probe",
+      "title": "Evaluare de securitate cu probe",
+      "agents": [
+        "paul"
+      ],
+      "trigger": "Modelul aplicației, constatări și contestare independentă în aria autorizată.",
+      "path": "references/securitate-cu-probe.md",
+      "upstream_basis": "garrytan/gstack@0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "method_kind": "adapted_Seevice_procedure_no_upstream_executables"
+    },
+    {
+      "id": "livrare-si-documentatie",
+      "title": "Livrare și documentație operațională",
+      "agents": [
+        "vali",
+        "tudor",
+        "andrei"
+      ],
+      "trigger": "Pachet de predare, schimbare operativă sau verificarea documentației serviciului.",
+      "path": "references/livrare-si-documentatie.md",
+      "upstream_basis": "garrytan/gstack@0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "method_kind": "adapted_Seevice_procedure_no_upstream_executables"
+    },
+    {
+      "id": "retrospectiva-si-valoare",
+      "title": "Retrospectivă IT și valoarea verificărilor",
+      "agents": [
+        "margi",
+        "bella",
+        "andrei"
+      ],
+      "trigger": "Audit/retrospectivă IT ori recomandări despre teste; fără modificări autonome de produs sau profil.",
+      "path": "references/retrospectiva-si-valoare.md",
+      "upstream_basis": "garrytan/gstack@0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "method_kind": "adapted_Seevice_procedure_no_upstream_executables"
+    }
+  ],
+  "catalog_grants_authority": false
+}

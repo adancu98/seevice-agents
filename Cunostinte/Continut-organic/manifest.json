@@ -1,0 +1,56 @@
+{
+  "kind": "curated_original_organic_content_procedures_index_and_templates",
+  "owner": "Olga",
+  "documentary_revision": "2026-11-10-team-review",
+  "default_use": "relevant_saved_modules_before_new_research",
+  "scope": "editorial strategy user needs voice planning web articles case studies organic social video scripts reuse accessibility facts rights privacy disclosure measurement costs delivery and later scoped operation",
+  "policy": "Organizare/baza-de-cunostinte.md",
+  "method": "Organizare/continut-organic.md",
+  "provenance": [
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "0c45752cd9f1cd501a911e43cfc7cd789e3469ad176d3be5705e3b80d6092694",
+      "sources": 23
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "a349eed37cf589ff1b651557cdae6cd4b40f24a0d09097703c97d4fe07144b6f",
+      "sources": 10
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "e1b04eb05f17ad626a0042a236419f0a8b34fa72471e7f4f65f5ae0c6fd39150",
+      "sources": 8
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "6c75847901c79c58b5e3a0bc2c63090df0b4b0f5567bc1e6a0d87e527fc7c164",
+      "sources": 5
+    }
+  ],
+  "content_type": "original Seevice procedures and hypothetical examples; concise sourced facts, no full publication copies or CV mirrors",
+  "files": [],
+  "total_words": 5885,
+  "self_exclusion": "Cunostinte/Continut-organic/manifest.json intentionally cannot hash itself",
+  "runtime_loading_or_RAG": "not_implemented_or_demonstrated",
+  "automatic_learning_or_scheduled_refresh": false,
+  "real_cases_interviews_API_tests_publications_or_scheduling": false,
+  "capability_grants": false,
+  "limitations": [
+    "Source claims are bounded by read scopes and dates; platform announcements and legal historical editions do not establish current universal rules or account entitlement.",
+    "Missing facts changed context contradictions or decision-critical unstable facts justify targeted checks without repeating full research.",
+    "Mandate account rights approval revision data and uncertain effects are always separate execution checks.",
+    "Hypothetical cases remain not_run actual_result null and execution_evidence empty."
+  ],
+  "previous_manifest_sha256": "5cd7c6c3e0e876a6934aef81faf992eed5547f662cce7b5b7ceea147469d46af",
+  "revision_scope": "targeted coherence and copywriter procedure supplement; seven existing modules preserved; no runtime activation",
+  "source_records_total": 46,
+  "distinct_source_URLs": 46,
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

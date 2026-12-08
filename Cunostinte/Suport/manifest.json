@@ -1,0 +1,51 @@
+{
+  "name": "Seevice Support knowledge library",
+  "agent": "Tudor",
+  "checked_on": "2026-11-09",
+  "files": [
+    {
+      "path": "incidente-si-comunicare.md",
+      "sha256": "83089e02c971a2f69878e7a943706a1af429e595256e602ef086a10640427ba7",
+      "bytes": 5313
+    },
+    {
+      "path": "index.md",
+      "sha256": "045c91a18a2a7d2140fdef57440b04361327ece50a2849c9c7e222b002f21787",
+      "bytes": 1821
+    },
+    {
+      "path": "intake-diagnostic.md",
+      "sha256": "449bef4b0308658089da9c8fac7e511b0d319577c6e97d3bb903bf7d4bc3650c",
+      "bytes": 5408
+    },
+    {
+      "path": "masurare-si-inchidere.md",
+      "sha256": "c6ccc5c296cd3b992581baca35c7499f0d52c828d4b89b63d0c75fcad9d7e540",
+      "bytes": 5039
+    },
+    {
+      "path": "mentenanta-si-continuitate.md",
+      "sha256": "e288cb6397d88d290b71944c9be660625c2efecbd6f12f8951532f3a35ada394",
+      "bytes": 4969
+    },
+    {
+      "path": "sabloane.md",
+      "sha256": "2b75a7234384fa80bc229feec31b4c636ab1929dc6c9cda2bc08e975cb5fc51f",
+      "bytes": 3620
+    },
+    {
+      "path": "surse.json",
+      "sha256": "c61caf8de77666dd0dcba33cffb6d6f4ec3355e2b314e22b3e0fde93f16a7b8d",
+      "bytes": 33879
+    }
+  ],
+  "manifest_self_hash": "excluded; external confirmation binds manifest",
+  "model_training_RAG_or_cloud_runtime_activated": false,
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

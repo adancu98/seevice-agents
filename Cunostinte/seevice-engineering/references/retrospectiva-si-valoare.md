@@ -1,0 +1,18 @@
+# Retrospectivă, valoarea testelor și instrucțiuni proporționale
+
+Margi aplică metoda în auditul autorizat al proiectului; Bella numai pentru procesul IT atribuit explicit. Nu înlocuiește metoda Lean pentru client, QA sau deciziile de management. Nu activează retrospectivă periodică, monitorizare ori învățare automată.
+
+## Intrare și livrabil
+
+Preia dosarul/reviziile, criteriile aplicabile atunci, populația și perioada, incidentele și reworkul cu probe, raportul anterior și acțiunile asociate. Predă un rezumat comparabil, recomandările anterioare cu starea/proba lor și puține acțiuni utile, fiecare cu responsabil propus, criteriu, verificator și pas următor. Numărul acțiunilor nu este o cotă; lipsurile rămân vizibile.
+
+## Analiză și urmărire
+
+1. Reia recomandările aplicabile din raportul anterior. Marchează rezolvată în aria verificată, parțială sau deschisă, citând schimbarea și dovada. Acest rezumat nu înlocuiește starea autorizată a acțiunii: implementat nu dovedește adoptat sau eficace. O recomandare fără ocazii suficiente de verificare păstrează limita, fără închidere fictivă.
+2. Compară cazuri și perioade compatibile, cu sursă și numitor. Separă simptomele, cauza susținută, ipotezele, recurența și efectele secundare. Păstrează și controalele care au funcționat. Commits, linii de cod, numărul testelor și volumul prompturilor nu sunt clasamente de calitate ori productivitate; un rezultat indisponibil nu devine zero. Margi păstrează constatările despre Luffy și Andrei nefiltrate și raportul original distinct de rezumat.
+3. Analiza valorii unui test este numai raportare. Pentru un candidat explică ce criteriu/risc protejează, modulul responsabil, proba independentă pe care o aduce, suprapunerea reală, istoricul și alternativa propusă. Include verificarea ulterioară necesară păstrării acoperirii. Un grep, o schemă ori un test lent pot proteja un contract important; costul, numărul sau asemănarea nu justifică singure ștergerea. Păstrează și candidații respinși motivat. Autorul competent poate modifica teste numai în mandatul separat aplicabil; Margi și Bella nu le șterg, nu le slăbesc și nu mută criteriile pentru verde.
+4. Pentru o instrucțiune repetitivă propune întâi corectarea cauzei la nivelul validatorului, instrumentului ori testului, când este responsabilitatea rolului desemnat. Dacă problema cere judecată, propune modificarea regulii existente sau o referință condițională scurtă, fără duplicarea politicii comune. Istoricul incidentului rămâne în dosar. Margi/Bella redactează numai propunerea în dosarul autorizat; un executant distinct aplică schimbarea autorizată, cu verificare independentă și comparație bază–candidat în etapa permisă.
+
+Exemplu ipotetic: două predări au folosit o versiune veche. Acțiunea propusă vizează verificarea identității la predare și o regresie relevantă, nu adăugarea aceleiași avertizări în toate profilurile. Eficacitatea se urmărește pe ocazii comparabile, fără procent inventat. Măsurătorile suplimentare de consum/model rămân amânate până la etapa stabilită de proprietar.
+
+Surse metodologice gstack, commit `0ead11c8e20a82e249f36c3abf89599dfe602324`, MIT, Copyright (c) 2026 Garry Tan: [retro](https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/retro/SKILL.md.tmpl), [test-audit](https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/test-audit/SKILL.md.tmpl), [write-skill](https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/write-skill/SKILL.md.tmpl). Adaptare proprie; fără executarea binarelor, scorurilor automate sau clasamentelor sursei.

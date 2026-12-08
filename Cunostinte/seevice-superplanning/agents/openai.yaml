@@ -1,0 +1,6 @@
+interface:
+  display_name: "Seevice Superplanning"
+  short_description: "Planuri Seevice cu cerințe, unități și dovezi"
+  default_prompt: "Folosește $seevice-superplanning pentru a pregăti prin Luffy un plan proporțional, cu cerințe, responsabili, dependențe și criterii verificabile."
+policy:
+  allow_implicit_invocation: true

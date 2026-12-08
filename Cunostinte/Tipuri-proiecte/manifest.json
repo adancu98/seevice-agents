@@ -1,0 +1,29 @@
+{
+  "updated_on": "2026-11-10",
+  "kind": "documentary_reusable_methods",
+  "runtime_loading_verified": false,
+  "files": [
+    {
+      "path": "index.md",
+      "sha256": "934fe230a175cf8ecac637631eac80896d052968862eea678fc2e5f040eeae14",
+      "bytes": 1139
+    },
+    {
+      "path": "sablon-ghid.md",
+      "sha256": "75b9f76842aad868448722c31c0363ef1f28b253999127f9cc6932b52863cff2",
+      "bytes": 2080
+    },
+    {
+      "path": "site-hotel.md",
+      "sha256": "2336b7f4da7d98d535da854fa3d5ffad08e877628a24ded240d5a0a81639ddbd",
+      "bytes": 3983
+    }
+  ],
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

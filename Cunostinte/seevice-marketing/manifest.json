@@ -1,0 +1,105 @@
+{
+  "skill_name": "seevice-marketing",
+  "revision": "2026-11-09-initial",
+  "content_kind": "original Seevice router and curated notes plus MIT-licensed pinned source reference files",
+  "license_file": "LICENSE-MIT.txt",
+  "source_repository": "https://github.com/coreyhaines31/marketingskills",
+  "source_commit": "96798cf38736ecdba015a1d2b0521b0c8f8f41dd",
+  "reference_skills": 53,
+  "reference_files": 0,
+  "review_scope": "inventory and integrity for all; deep reading for selected guides/references as recorded in research reports, not a full CLI behavior audit",
+  "default_use": "read Seevice rules and selected source only; no full research repetition",
+  "model_training": false,
+  "source_entrypoints_are_reference_data": true,
+  "implicit_invocation": true,
+  "active_local_target": "[LOCAL_AUTHORIZED_PATH]",
+  "active_install_file_set": [
+    "LICENSE-MIT.txt",
+    "NOTICE.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "catalog.json",
+    "catalog.md",
+    "index.md",
+    "provenienta.json",
+    "references/aplicare-si-predare.md",
+    "references/reguli-seevice.md",
+    "references/sabloane.md",
+    "references/seo-si-continut.md",
+    "manifest.json"
+  ],
+  "files": [
+    {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+      "bytes": 1069
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "60956bbd5d536ffcd376f037838c3fd25f0d5756d78ee9c29317526dd403befa",
+      "bytes": 1268
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "aa0f8070806dbd875c13be9d45e35f9271d8c14a8993c97c61f86bc81cbad166",
+      "bytes": 3029
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "08b2f61af48c1527b2dfa52b086c877bb13052bccda437a0a6fc4badc16d2d98",
+      "bytes": 154
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "d19e0db715b58ca965097ef405ac9e3ec82425c9a28f6003392da73a9cadb149",
+      "bytes": 19201
+    },
+    {
+      "path": "catalog.md",
+      "sha256": "1c57b225c36e93ebc1afe969733bec05a0ec65e7846f5c865ce4af10e60ed6e5",
+      "bytes": 8891
+    },
+    {
+      "path": "index.md",
+      "sha256": "d70445f93aefbe875c2b04b915c1de0f6ae3f0ce086d9ad51042e68da07e482e",
+      "bytes": 1533
+    },
+    {
+      "path": "provenienta.json",
+      "sha256": "7b692a27d6b83b1ea48c26dc5b60285ba9521f8bd6d9de330129baf88f595e97",
+      "bytes": 585
+    },
+    {
+      "path": "references/aplicare-si-predare.md",
+      "sha256": "c1322fbe69dca9a4d245f213333b2f11edecf39d185fa256fd40b4112180cc4d",
+      "bytes": 6948
+    },
+    {
+      "path": "references/reguli-seevice.md",
+      "sha256": "9d02dfa1cad3894875da61c7a4f2ef66ecbee4406ac03f9d7ce1592cffab6459",
+      "bytes": 4756
+    },
+    {
+      "path": "references/sabloane.md",
+      "sha256": "c3a99949a4c3361defca8b4af5a885ba6c655a3603a87c9bcef5f02acff2f0ae",
+      "bytes": 2489
+    },
+    {
+      "path": "references/seo-si-continut.md",
+      "sha256": "2c2569344f6f2a76073f864ba19fdc407d0263a72bc6d9013e3ad34a6028a81e",
+      "bytes": 11778
+    }
+  ],
+  "manifest_self_hash": "excluded; active installed bytes and external cloud proof cover manifest",
+  "new_accounts_MCP_or_marketing_loops_activated": false,
+  "cloud_executor_loading_verified": false,
+  "automatic_learning_or_upstream_refresh": false,
+  "raw_reference_corpus_distributed": false,
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

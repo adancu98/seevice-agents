@@ -1,0 +1,455 @@
+{
+  "checked_on": "2026-11-09",
+  "kind": "source catalog and research provenance, not an archive of third-party publications",
+  "reports": [
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "002efbef7ea65f0d712949f4c1ac91cad3d05c162936b942c3d0f1506072eb87"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "37b27d11074f3ca47b64cf92bb34ebf20c70690660546b305f9f2780860e36b9"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "70c2d04f026698b60593f9373a720109947a92e280c621fac3e23c871ecbab47"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "d81dbc516e0d3aaaa182703bbcaa7ad6c2d856a7d154a94c0021a0b50a9da7a4"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "7a5cbfaf32a46ff7d14c8745dc50c65bd79e7bb9449d7fc96a9f09bf668b9123"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "LEI-VSM",
+      "title": "Value-Stream Mapping",
+      "url": "https://www.lean.org/lexicon-terms/value-stream-mapping/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția și secțiunile despre fluxul material/informațional, starea actuală și cea viitoare, familia de produse și măsurile hărții, prezentate în corpul rezultatului primar. Deschiderea separată a paginii nu a expus integral textul. Cărțile și materialele legate nu au fost citite.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-PDCA",
+      "title": "PDCA",
+      "url": "https://www.lean.org/lexicon-terms/pdca/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Pagina publică: definiție și pașii Plan, Do, Check, Act; nu materialele externe sau cărțile.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-A3",
+      "title": "A3 Report",
+      "url": "https://www.lean.org/lexicon-terms/a3-report/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția, condiția actuală, analiza, contramăsurile, planul, probele și dialogul dintre responsabil și părțile implicate; fără copierea șabloanelor sau imaginilor.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-5S",
+      "title": "Five S",
+      "url": "https://www.lean.org/lexicon-terms/five-s/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Corpul rezultatului primar cu definițiile și avertismentul despre programele birocratice de ordine. Încercările de deschidere directă au expirat; nu pretindem citirea completă prin pagina deschisă.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-STANDARD",
+      "title": "Standardized Work",
+      "url": "https://www.lean.org/lexicon-terms/standardized-work/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția industrială, beneficiile, documentele de lucru și actualizarea standardului când se schimbă condițiile; nu formularele legate.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-OEE",
+      "title": "Overall Equipment Effectiveness",
+      "url": "https://www.lean.org/lexicon-terms/overall-equipment-effectiveness/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția și cele trei componente; nu au fost preluate exemplele numerice.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "LEI-GEMBA",
+      "title": "Gemba",
+      "url": "https://www.lean.org/lexicon-terms/gemba/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția locului efectiv al muncii și observarea/înțelegerea condițiilor înaintea acțiunii; nu imaginile.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "ASQ-DMAIC",
+      "title": "DMAIC",
+      "url": "https://asq.org/quality-resources/dmaic",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Etapele Define, Measure, Analyze, Improve, Control și diferența dintre un proces existent și proiectarea unuia nou; nu cursurile sau cărțile.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "ASQ-RCA",
+      "title": "Root Cause Analysis",
+      "url": "https://asq.org/quality-resources/root-cause-analysis",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiții, limitele RCA folosit singur, metodele și implicarea oamenilor care cunosc și vor aplica schimbarea; fără cartea recomandată.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "ASQ-SPC",
+      "title": "Control Chart",
+      "url": "https://asq.org/quality-resources/control-chart",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Utilizare, date în ordine temporală, limite de control și reacția la semnale; nu instrumentele software externe.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "NIST-SPC",
+      "title": "6.3.1. What are Control Charts?",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Textul definiției, riscul semnalelor false, distribuții și investigarea modelelor temporale; formulele ilustrative nu au fost implementate.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "NIST-CAP",
+      "title": "6.1.6. What is Process Capability?",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Definiția, condiția de stabilitate, ipotezele distribuției și incertitudinea estimărilor. Nu se transcriu formulele, exemplele sau tabelele și nu se revendică validarea lor numerică.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "IHI-MEASURES",
+      "title": "Model for Improvement: Establishing Measures",
+      "url": "https://www.ihi.org/library/model-for-improvement/establishing-measures",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Măsuri de rezultat, de proces și de echilibrare, date temporale, date existente și eșantionare; nu protocoalele clinice.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "IHI-PDSA",
+      "title": "Model for Improvement: Testing Changes",
+      "url": "https://www.ihi.org/library/model-for-improvement/testing-changes",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Scopul testării locale, pașii Plan/Do/Study/Act, condiții diferite, efecte secundare, interacțiuni și oprirea unei schimbări fără efect; nu adaptare de tratamente.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "IHI-IMPLEMENT",
+      "title": "Model for Improvement: Implementing Changes",
+      "url": "https://www.ihi.org/library/model-for-improvement/implementing-changes",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Diferența test/implementare și integrarea în documentare, instruire și activitatea obișnuită; fără adoptarea exemplelor clinice.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "IHI-TEAM",
+      "title": "Model for Improvement: Forming the Team",
+      "url": "https://www.ihi.org/library/model-for-improvement/forming-team",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Scopul și limitele sistemului, reprezentarea oamenilor afectați, responsabilul de proces, expertiza de metodă și de domeniu și sponsorul; nu echipa clinică exemplificată.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "KANBAN-FLOW",
+      "title": "The Kanban Guide — May 2025",
+      "url": "https://kanbanguides.org/the-kanban-guide/2025.5/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Contextul, definirea fluxului și începutului/finalului, controlul WIP, cele patru definiții de flux și secțiunile de licență vizibile; nu materialele de formare externe.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-S01",
+      "title": "Tracey Richardson — LEI Faculty",
+      "url": "https://www.lean.org/about-lei/faculty/tracey-richardson/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Biography paragraphs (parsed lines7–9), including coaching, A3/problem-solving, workforce development and business-plan alignment; cookies/navigation excluded.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-S02",
+      "title": "About Art Smalley — Art of Lean",
+      "url": "https://artoflean.com/about/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Professional biography and credentials sections (parsed lines7–41); no contact link or booking operation used.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-S03",
+      "title": "Mark Graban — professional biography PDF",
+      "url": "https://www.markgraban.com/wp-content/uploads/2026/03/mark_graban_bio.pdf",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "One-page PDF, professional paragraphs, publications/education/experience (parsed lines0–42). Footer contact details were not retained.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-S04",
+      "title": "About Katie Anderson",
+      "url": "https://kbjanderson.com/about/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Professional history/approach, parsed lines57–68,89–113,124–147; personal-life narrative, testimonials and booking prompts not used as evidence of efficacy.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-S05",
+      "title": "Art Smalley — Problem-Solving Methodology & AI-Enabled Tools",
+      "url": "https://tech.lean.org/team/art-smalley",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Role/expertise bullets and professional context, parsed lines20–30. Marketing statements about AI acceleration not treated as measured outcomes.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-E01",
+      "title": "Lean Operational Excellence Process Manager — Great Dane",
+      "url": "https://careers-greatdane.icims.com/jobs/4342/lean-operational-excellence-process-manager-i/job?in_iframe=1",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Role, responsibilities and qualifications, parsed lines30–93. Page heading is Process Manager; search title/URL level suffixes were not used to infer seniority beyond stated experience.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-E02",
+      "title": "Digital Expert for Sales Process and Excellence — Bosch",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000108149286",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "English job summary, responsibilities and qualifications, parsed lines17–46. Unrelated-looking general company introduction, recruiter/contact and application material excluded.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-E03",
+      "title": "Finance Continuous Improvement Manager — Malaria Consortium",
+      "url": "https://malariaconsortium.current-vacancies.com/Jobs/Advert/4261030?cid=2061&t=Finance-Continuous-Improvement-Manager",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Job purpose and requirements, parsed lines19–34; closure notice at line74 observed. Applicant privacy/contact details and salary not retained.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "COMP-E04",
+      "title": "Director, Annual Planning, Lean & CI — CenterPoint Energy",
+      "url": "https://careers.centerpointenergy.com/job/Houston-Director%2C-Annual-Planning%2C-Lean-%26-CI-TX-77002/1447173100/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Job summary, essential functions, education/experience, parsed lines95–122; posted date visible03.11.2026. Application and employment/legal boilerplate not used.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-PM-README",
+      "title": "process-intelligence-solutions/pm4py",
+      "url": "https://github.com/process-intelligence-solutions/pm4py/blob/9a9237d850ff25dcffd884026a7f787049c76ed5/README.md",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full README read, including license and optional-dependency sections.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-PM-LICENSE",
+      "title": "process-intelligence-solutions/pm4py",
+      "url": "https://github.com/process-intelligence-solutions/pm4py/blob/9a9237d850ff25dcffd884026a7f787049c76ed5/LICENSE",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Pinned full file fetched/hashed; header and sections 2,4,5,6,13 read. The search-rendered branch LICENSE was also consulted; no claim of line-by-line legal audit.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-PM-DATA",
+      "title": "process-intelligence-solutions/pm4py",
+      "url": "https://github.com/process-intelligence-solutions/pm4py/blob/9a9237d850ff25dcffd884026a7f787049c76ed5/docs/source/getting_started.rst",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full file fetched/hashed, but large output clipped: read Importing Your First Event Log, Loading CSV Files in a separate complete read, and visible process-discovery/DFG sections. Not full-body reading.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-BPMN-README",
+      "title": "bpmn-io/bpmn-js",
+      "url": "https://github.com/bpmn-io/bpmn-js/blob/546a06984f38d8d3383cf9365f7916a63395eb85/README.md",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full README read.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-BPMN-LICENSE",
+      "title": "bpmn-io/bpmn-js",
+      "url": "https://github.com/bpmn-io/bpmn-js/blob/546a06984f38d8d3383cf9365f7916a63395eb85/LICENSE",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full license body read; not normalized to MIT.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-BPMN-WALK",
+      "title": "bpmn-io/bpmn-js",
+      "url": "https://bpmn.io/toolkit/bpmn-js/walkthrough/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Public walkthrough introduction, usage, extensibility and meta-model sections read; no examples executed.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-QI-README",
+      "title": "anhoej/qicharts2",
+      "url": "https://github.com/anhoej/qicharts2/blob/06773e0833cb02f64aae08c47aeeaab06bc5c117/README.md",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full README read.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-QI-DESCRIPTION",
+      "title": "anhoej/qicharts2",
+      "url": "https://github.com/anhoej/qicharts2/blob/06773e0833cb02f64aae08c47aeeaab06bc5c117/DESCRIPTION",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full DESCRIPTION read, including exact License field.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-QI-LICENSE-MISSING",
+      "title": "anhoej/qicharts2",
+      "url": "https://github.com/anhoej/qicharts2/blob/06773e0833cb02f64aae08c47aeeaab06bc5c117/LICENSE",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Exact LICENSE URL requested; HTTP404 observed. Not a full repository-wide copyright/license search.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-QI-API",
+      "title": "anhoej/qicharts2",
+      "url": "https://github.com/anhoej/qicharts2/blob/06773e0833cb02f64aae08c47aeeaab06bc5c117/man/qic.Rd",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full qic.Rd read; all example code remained unexecuted.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-GPL3",
+      "title": "anhoej/qicharts2",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.txt",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Official full license fetched/hashed; header and clauses 0, 2, 5 read. Not a complete legal-opinion review.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-KAN-README",
+      "title": "kanboard/kanboard",
+      "url": "https://github.com/kanboard/kanboard/blob/37ef9101bf45ac7b963d79fe0c117729a891cfdb/README.md",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full README read, including maintenance-mode declaration.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-KAN-LICENSE",
+      "title": "kanboard/kanboard",
+      "url": "https://github.com/kanboard/kanboard/blob/37ef9101bf45ac7b963d79fe0c117729a891cfdb/LICENSE",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Full LICENSE read.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-KAN-BOARDS",
+      "title": "kanboard/kanboard",
+      "url": "https://docs.kanboard.org/v1/user/boards/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Public Boards document body read; screenshots not treated as executed UI evidence.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-KAN-TASKS",
+      "title": "kanboard/kanboard",
+      "url": "https://docs.kanboard.org/v1/user/tasks/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Public Tasks document body read, especially creation/closing/transitions/recurrence/lead-cycle time; no task created.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GH-KAN-REQ",
+      "title": "kanboard/kanboard",
+      "url": "https://docs.kanboard.org/v1/admin/requirements/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Public Requirements and Prerequisites body read; versions are date-bound documentation, not verified deployment compatibility.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "GOV-EFF",
+      "title": "The Government Efficiency Framework",
+      "url": "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Public sections 2, 3.3–3.4, 4.1–4.8 as returned by source read; not all linked books or annexes.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "NIST-OFFICE",
+      "title": "Not Just for the Shop Floor — Lean Tools Help Manufacturer Identify Front Office Efficiencies",
+      "url": "https://www.nist.gov/mep/successstories/2023/not-just-shop-floor-lean-tools-help-manufacturer-identify-front-office",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Company challenge, MEP role, reported results and displayed created date. URL year is not treated as publication date.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "NHS-SPC-UNAVAILABLE",
+      "title": "Statistical process control tool",
+      "url": "https://www.england.nhs.uk/statistical-process-control-tool/",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Direct source open returned JavaScript/robot verification; no bypass attempted.",
+      "status": "direct_source_unavailable",
+      "relied_on": false
+    },
+    {
+      "source_id": "CV-BALZER",
+      "title": "Curriculum vitae — William K. Balzer",
+      "url": "https://www.leanhighereducation.com/cv",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Identity, education, academic/administrative experience, consulting examples, teaching, research interests and relevant Lean publications displayed in source read; not every bibliography item or linked publication.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    },
+    {
+      "source_id": "CV-NGUYEN",
+      "title": "Victor Nguyen — Resume",
+      "url": "https://victornguyen.tech/files/resume.pdf",
+      "research_report": "PUBLIC_EXPORT.md#surse-excluse",
+      "read_scope": "Both PDF pages parsed, with emphasis on Consultant and Senior Systems Analyst experience, digital workflows/approvals and Lean Six Sigma work; no visual-layout evaluation.",
+      "status": "See report for read scope and limitations",
+      "relied_on": "See report"
+    }
+  ],
+  "source_read_details_and_claims_in_reports": true,
+  "bios_CVs_and_jobs_are_competency_references_not_agent_experience": true,
+  "GitHub_code_installed_or_executed": false,
+  "targeted_verification_only_when_material_gap_or_unstable_fact_requires": true
+}

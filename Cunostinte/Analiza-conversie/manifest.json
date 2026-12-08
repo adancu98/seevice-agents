@@ -1,0 +1,150 @@
+{
+  "domain": "Analiză și conversie",
+  "owner": "Emma",
+  "prepared_on": "2026-11-09",
+  "content_kind": "original curated Seevice procedures and templates with primary-source provenance",
+  "default_mode": "reuse relevant modules; targeted current verification for material gaps or unstable decision-critical facts",
+  "runtime_loading_or_RAG_implemented": false,
+  "learning_or_scheduled_refresh_activated": false,
+  "sources_register": "../../PUBLIC_EXPORT.md#surse-excluse",
+  "sources_register_sha256": null,
+  "source_entries": 48,
+  "distinct_source_urls": 47,
+  "full_third_party_publications_downloaded_as_library": false,
+  "modules": [
+    {
+      "path": "cazuri-si-competente.md",
+      "revision": "2026-11-09-initial",
+      "sha256": "2dcf5f5cb696d20282c1b3253e54e45e006205fb550b4c789b8fd4287abbf101",
+      "bytes": 4892,
+      "source_ids_referenced": [
+        "ANA-C01",
+        "ANA-C02",
+        "ANA-C03",
+        "ANA-C04",
+        "ANA-U01",
+        "ANA-U02",
+        "ANA-U03",
+        "ANA-U04",
+        "ANA-U05"
+      ],
+      "role": "original working procedure or template"
+    },
+    {
+      "path": "controlul-concluziilor-si-urmarirea.md",
+      "role": "original working procedure",
+      "revision": "2026-11-09-reverificare",
+      "sha256": "e85ff67c06375db5723e183adc809c70f1cff0d19f747a149455af8109c09e3e",
+      "bytes": 6222,
+      "source_ids_referenced": [
+        "ANA-N03",
+        "ANA-N06",
+        "ANA-S03",
+        "ANA-S06",
+        "ANA-S24"
+      ]
+    },
+    {
+      "path": "diagnostic-si-conversie.md",
+      "revision": "2026-11-09-initial",
+      "sha256": "188121da11315f67a070493a266d9edadf970049e44fadc4b825ae3e6cc754fa",
+      "bytes": 7062,
+      "source_ids_referenced": [
+        "ANA-S02",
+        "ANA-S20",
+        "ANA-S21",
+        "ANA-S22",
+        "ANA-S23"
+      ],
+      "role": "original working procedure or template"
+    },
+    {
+      "path": "experimente-si-reverificare.md",
+      "revision": "2026-11-09-initial",
+      "sha256": "8377cf2fd56ae86446c9cfc18a06322b452ac3f5ebfec85331185eb0c5fda6cf",
+      "bytes": 6081,
+      "source_ids_referenced": [
+        "ANA-S24"
+      ],
+      "role": "original working procedure or template"
+    },
+    {
+      "path": "index.md",
+      "revision": "2026-11-09-reverificare",
+      "sha256": "1982d21df161eec8e43016e9a2a31335593b4895c1f047eb044ddbdcb8c526d8",
+      "bytes": 3312,
+      "source_ids_referenced": [],
+      "role": "index"
+    },
+    {
+      "path": "masurare-si-calitatea-datelor.md",
+      "revision": "2026-11-09-initial",
+      "sha256": "7226b2bd88804d5e1f97dd6262c89201c86922c2bda8e124afe0da7b76b1ac7d",
+      "bytes": 7071,
+      "source_ids_referenced": [
+        "ANA-S01",
+        "ANA-S02",
+        "ANA-S03",
+        "ANA-S04",
+        "ANA-S06",
+        "ANA-S07",
+        "ANA-S08",
+        "ANA-S09",
+        "ANA-S10",
+        "ANA-S11",
+        "ANA-S12",
+        "ANA-S13",
+        "ANA-S14",
+        "ANA-S15",
+        "ANA-S16",
+        "ANA-S17",
+        "ANA-S18",
+        "ANA-S19",
+        "ANA-S25",
+        "ANA-S26",
+        "ANA-S27",
+        "ANA-S29",
+        "ANA-S30"
+      ],
+      "role": "original working procedure or template"
+    },
+    {
+      "path": "n8n-si-operare.md",
+      "revision": "2026-11-09-initial",
+      "sha256": "ff2358213e967a167e9e311185fd7c5448f28d5f193dbf15b93136f71d624e49",
+      "bytes": 10705,
+      "source_ids_referenced": [
+        "ANA-N01",
+        "ANA-N02",
+        "ANA-N03",
+        "ANA-N04",
+        "ANA-N05",
+        "ANA-N06",
+        "ANA-N07",
+        "ANA-N08",
+        "ANA-S01",
+        "ANA-S03",
+        "ANA-S17"
+      ],
+      "role": "original working procedure or template"
+    },
+    {
+      "path": "sabloane.md",
+      "revision": "2026-11-09-reverificare",
+      "sha256": "6f852f871f1b898a4064b262b0d5dcd65fd1184a153e331cdc60f87eeae6abc5",
+      "bytes": 11075,
+      "source_ids_referenced": [],
+      "role": "original working procedure or template"
+    }
+  ],
+  "manifest_self_hash": "excluded to avoid circularity; external cloud proof and archive manifest cover it",
+  "client_data_in_general_library": false,
+  "revision_note": "targeted correction and follow-through recheck; initial research reused",
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

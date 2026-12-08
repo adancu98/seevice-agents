@@ -1,0 +1,46 @@
+{
+  "kind": "curated_original_knowledge_not_original_page_mirror_or_runtime_control",
+  "owner_agent": "anita",
+  "compiled_on": "2026-11-09",
+  "policy": "Organizare/baza-de-cunostinte.md",
+  "index": "Cunostinte/CRM/index.md",
+  "default_use": "read_index_then_reuse_relevant_modules_without_full_research_repetition",
+  "source_snapshot": [
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "2cfc4f1c8aee6df33dde6c66fc2abf726409e50066e0d2f3f162562bb078191c"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "725e2850851ad04cd2b91a355cd66833cb1b982d3b45ae08dd221e2b8b5a792d"
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "87847432bc55f92e28dff46ea4129c6253f4de7d0d9533b436b1f73847c1ae59"
+    }
+  ],
+  "source_count": 39,
+  "scope": [
+    "general_CRM_implementation_procedures",
+    "bounded_vendor_notes_from_saved_research",
+    "blank_templates_and_hypothetical_examples_only"
+  ],
+  "files": [],
+  "runtime_loading_or_RAG_activated": false,
+  "periodic_refresh_or_automatic_learning_activated": false,
+  "time_only_expiry": null,
+  "fresh_research_on_every_project_required": false,
+  "live_mandate_permissions_account_and_effect_checks_preserved": true,
+  "limitations": [
+    "Not a full copy of all vendor manuals or CVs.",
+    "Version/plan/current-decision gaps require targeted evidence as policy states.",
+    "Manifest proves file identity, not model ingestion or successful execution."
+  ],
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}

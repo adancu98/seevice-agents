@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-11",
+  "repository": "garrytan/gstack",
+  "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+  "license": "MIT; copyright 2026 Garry Tan",
+  "license_file": "licenses/gstack-MIT.txt",
+  "adaptation": "Romanian Seevice procedures with retained role/effect boundaries; no upstream executable or installer copied",
+  "source_records": [
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "LICENSE",
+      "git_blob_sha": "35029511144443297cad2d26e4bac17d0e352f93",
+      "content_characters": 1066,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/LICENSE",
+      "stored_full_source": true
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "office-hours/sections/phase-2a-startup-diagnostic.md.tmpl",
+      "git_blob_sha": "bc3689c3418c5b09d9f4d850f57c08f54d38d015",
+      "content_characters": 13458,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/office-hours/sections/phase-2a-startup-diagnostic.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "plan-eng-review/sections/review-sections.md.tmpl",
+      "git_blob_sha": "777470acbda0c788a2c3e03cfea1144ce8f81a85",
+      "content_characters": 35983,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/plan-eng-review/sections/review-sections.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "plan-design-review/sections/review-sections.md.tmpl",
+      "git_blob_sha": "c8a5b66c4d43c0031839cda933edd1b3b3e77bc2",
+      "content_characters": 20319,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/plan-design-review/sections/review-sections.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "review/checklist.md",
+      "git_blob_sha": "074ff3d8208cd5c352b0000aee07d377ffae3ed5",
+      "content_characters": 24594,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/review/checklist.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "qa-only/sections/exploratory.md",
+      "git_blob_sha": "e9540fe2c80f3f54127584a6f927dc27863a8704",
+      "content_characters": 8610,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/qa-only/sections/exploratory.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "cso/sections/audit-phases.md",
+      "git_blob_sha": "ef80711b3fe05d61df12fde9db146961cafc7175",
+      "content_characters": 15501,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/cso/sections/audit-phases.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "document-release/SKILL.md.tmpl",
+      "git_blob_sha": "c568872ca7985ccdb31a25d778be7a370320a97e",
+      "content_characters": 8736,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/document-release/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "retro/SKILL.md.tmpl",
+      "git_blob_sha": "51560fdc8c33ded5398d14044966d0b393b47794",
+      "content_characters": 40185,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/retro/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "test-audit/SKILL.md.tmpl",
+      "git_blob_sha": "4c66b7b7c715063301add0e9e60ae0f460044241",
+      "content_characters": 7661,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/test-audit/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "write-skill/SKILL.md.tmpl",
+      "git_blob_sha": "877c8b013f24d779d9d4536bc62d4e9e370a8cc7",
+      "content_characters": 3662,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/write-skill/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "verify/SKILL.md",
+      "git_blob_sha": "2c13cc1ab52f9675387a30bf1336ecabf96411a2",
+      "content_characters": 11290,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/verify/SKILL.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "autoplan/sections/design-phase.md.tmpl",
+      "git_blob_sha": "d39e93e3142af1a2a3211f6211b7c842f60ce344",
+      "content_characters": 4196,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/autoplan/sections/design-phase.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "autoplan/sections/eng-phase.md.tmpl",
+      "git_blob_sha": "9ee9534bf2888a4920e0f68b18fe235955203b12",
+      "content_characters": 5803,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/autoplan/sections/eng-phase.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "cso/SKILL.md",
+      "git_blob_sha": "ef9ef28f9c34ed3d7931e7338bc3b47dc9bb21e8",
+      "content_characters": 18739,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/cso/SKILL.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "document-generate/SKILL.md.tmpl",
+      "git_blob_sha": "33f846038d2f07023673bd91f53d8248d5156df3",
+      "content_characters": 15768,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/document-generate/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "land-and-deploy/sections/readiness-gate.md.tmpl",
+      "git_blob_sha": "df742d514ffa146ad1261c98d743b65630665c8e",
+      "content_characters": 15719,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/land-and-deploy/sections/readiness-gate.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "plan-ceo-review/SKILL.md.tmpl",
+      "git_blob_sha": "1f55d3a87eeb83ef9ca72203fa547b1505259394",
+      "content_characters": 31065,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/plan-ceo-review/SKILL.md.tmpl",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "qa-only/sections/reporting.md",
+      "git_blob_sha": "2c16f56e3e1e824d5e44473bbd17755bf038eded",
+      "content_characters": 4879,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/qa-only/sections/reporting.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "qa/sections/system-functional.md",
+      "git_blob_sha": "50b281ad7b91c35eb53db648c31b41abb76087c8",
+      "content_characters": 3931,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/qa/sections/system-functional.md",
+      "stored_full_source": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "commit": "0ead11c8e20a82e249f36c3abf89599dfe602324",
+      "path": "test-audit/SKILL.md",
+      "git_blob_sha": "03c444f6fe901b5af3aaa65581e865f3f39b05ae",
+      "content_characters": 17649,
+      "read_on": "2026-11-11",
+      "url": "https://github.com/garrytan/gstack/blob/0ead11c8e20a82e249f36c3abf89599dfe602324/test-audit/SKILL.md",
+      "stored_full_source": false
+    }
+  ],
+  "authority_granted": false,
+  "model_training": false,
+  "measured_quality_or_token_savings_proven": false,
+  "excluded": [
+    "fixed_retry_caps",
+    "QA_product_auto_fix",
+    "automatic_push_merge_deploy",
+    "global_hooks_and_auto_updates",
+    "external_model_review_defaults",
+    "universal_design_blacklists",
+    "automatic_profile_rewriting",
+    "new_agent_or_MCP_activation"
+  ]
+}

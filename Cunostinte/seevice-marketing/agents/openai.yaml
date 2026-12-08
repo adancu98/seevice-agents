@@ -1,0 +1,5 @@
+interface:
+  display_name: "Seevice Marketing"
+  short_description: "Metode de marketing pentru echipa Seevice"
+policy:
+  allow_implicit_invocation: true

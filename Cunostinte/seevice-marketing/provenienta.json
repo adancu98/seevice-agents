@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "pinned_commit": "96798cf38736ecdba015a1d2b0521b0c8f8f41dd",
+  "source_license": "MIT",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "license_file": "LICENSE-MIT.txt",
+  "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+  "public_distribution": "curated Seevice modules only",
+  "raw_source_corpus_distributed": false,
+  "raw_source_file_inventory_distributed": false,
+  "upstream_author_and_license_preserved": true,
+  "public_note": "PUBLIC_EXPORT.md#surse-excluse"
+}

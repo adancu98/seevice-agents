@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seevice Engineering"
+  short_description: "Metode selectate pentru dezvoltare și verificare"
+  default_prompt: "Folosește $seevice-engineering pentru partea de dezvoltare sau verificare atribuită, păstrând regulile și predările Seevice."

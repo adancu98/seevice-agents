@@ -1,0 +1,432 @@
+{
+  "kind": "public_method_catalog_raw_corpus_excluded",
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "pinned_commit": "96798cf38736ecdba015a1d2b0521b0c8f8f41dd",
+  "skills": [
+    {
+      "name": "ab-testing",
+      "proposed_owner": "Emma",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/ab-testing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "ad-creative",
+      "proposed_owner": "Alex",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/ad-creative/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "ads",
+      "proposed_owner": "Alex",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/ads/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "ai-seo",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/ai-seo/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "analytics",
+      "proposed_owner": "Emma",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/analytics/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "aso",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/aso/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "attribution",
+      "proposed_owner": "Emma",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/attribution/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "churn-prevention",
+      "proposed_owner": "Anita",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/churn-prevention/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "co-marketing",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/co-marketing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "cold-email",
+      "proposed_owner": "Sorin",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/cold-email/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "community-marketing",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/community-marketing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "competitor-profiling",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/competitor-profiling/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "competitors",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/competitors/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "content-strategy",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/content-strategy/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "conversion-tracking",
+      "proposed_owner": "Emma",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/conversion-tracking/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "copy-editing",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/copy-editing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "copywriting",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/copywriting/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "cro",
+      "proposed_owner": "Emma",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/cro/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "customer-research",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/customer-research/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "directory-submissions",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/directory-submissions/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "emails",
+      "proposed_owner": "Anita",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/emails/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "events",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/events/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "free-tools",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/free-tools/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "image",
+      "proposed_owner": "Petrică",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/image/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "influencer-marketing",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/influencer-marketing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "launch",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/launch/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "lead-magnets",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/lead-magnets/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "link-building",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/link-building/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "marketing-council",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/marketing-council/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "marketing-ideas",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/marketing-ideas/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "marketing-loops",
+      "proposed_owner": "Ioana",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/marketing-loops/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "marketing-plan",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/marketing-plan/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "marketing-psychology",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/marketing-psychology/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "offers",
+      "proposed_owner": "Ramona",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/offers/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "onboarding",
+      "proposed_owner": "Petrică",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/onboarding/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "paywalls",
+      "proposed_owner": "Petrică",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/paywalls/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "popups",
+      "proposed_owner": "Petrică",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/popups/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "pricing",
+      "proposed_owner": "Ramona",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/pricing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "product-marketing",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/product-marketing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "programmatic-seo",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/programmatic-seo/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "prospecting",
+      "proposed_owner": "Sorin",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/prospecting/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "public-relations",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/public-relations/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "referrals",
+      "proposed_owner": "Anita",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/referrals/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "reverse-engineer-marketing",
+      "proposed_owner": "Mara",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/reverse-engineer-marketing/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "revops",
+      "proposed_owner": "Anita",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/revops/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "sales-enablement",
+      "proposed_owner": "Ramona",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/sales-enablement/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "schema",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/schema/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "seo-audit",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/seo-audit/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "signup",
+      "proposed_owner": "Petrică",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/signup/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "site-architecture",
+      "proposed_owner": "Iacob",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/site-architecture/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "sms",
+      "proposed_owner": "Anita",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/sms/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "social",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/social/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    },
+    {
+      "name": "video",
+      "proposed_owner": "Olga",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/video/SKILL.md",
+      "source_distributed": false,
+      "public_note": "PUBLIC_EXPORT.md#surse-excluse",
+      "reference_only_not_permissions": true
+    }
+  ],
+  "source_path_base": "repository root; external sources require a separate relevant read"
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "curated_original_SEO_procedures_index_and_templates",
+  "owner": "Iacob",
+  "documentary_revision": "2026-11-10-team-review",
+  "default_use": "relevant_saved_modules_before_new_research",
+  "scope": "SEO strategy intent architecture onpage technical diagnosis migrations local ecommerce international media measurement prioritization delivery and costs",
+  "policy": "Organizare/baza-de-cunostinte.md",
+  "method": "Organizare/optimizare-seo.md",
+  "provenance": [
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "cc013c49c20a8b0465057b5f7a03a4681978e44bab3c9135a8bd46699019901d",
+      "sources": 34
+    },
+    {
+      "path": "PUBLIC_EXPORT.md#surse-excluse",
+      "sha256": "097765c9794f3e5187b0208026df4c233273c3304b8eea2c5e56997b4ae3066d",
+      "sources": 6
+    }
+  ],
+  "content_type": "original Seevice procedures and hypothetical examples; concise sourced facts, not full publication copies or CV mirrors",
+  "files": [],
+  "total_words": 4859,
+  "self_exclusion": "Cunostinte/SEO/manifest.json intentionally cannot hash itself",
+  "runtime_loading_or_RAG": "not_implemented_or_demonstrated",
+  "automatic_learning_or_scheduled_refresh": false,
+  "live_crawls_API_calls_tests_or_publications": false,
+  "capability_grants": false,
+  "limitations": [
+    "Source facts describe documented read scopes at the recorded date, not permanently current policy or account entitlement.",
+    "Missing facts, changed context or decision-critical unstable information justify targeted checks, without repeating the full research.",
+    "Execution authority, account, rights, data and uncertain effects are always distinct checks.",
+    "Hypothetical cases are not_run with actual_result null and execution_evidence empty."
+  ],
+  "public_adaptation": {
+    "kind": "sanitized_public_copy",
+    "local_file_hashes": "recomputed_for_this_copy",
+    "upstream_provenance": "preserved",
+    "raw_source_corpora_and_private_research_distributed": false,
+    "runtime_activated": false
+  }
+}
